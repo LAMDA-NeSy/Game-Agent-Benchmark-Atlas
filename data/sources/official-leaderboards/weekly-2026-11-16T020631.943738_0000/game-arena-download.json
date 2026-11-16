@@ -1,0 +1,5548 @@
+{
+  "rows": [
+    {
+      "modelVersionName": "Gemini 4 Carbon",
+      "modelVersionSlug": "gemini-4-carbon",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 638.1723925002042,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 7.242033875656944,
+                "minus": 7.0233026499682865
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 638.1723925002042,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 7.242033875656944,
+                "minus": 7.0233026499682865
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 6372,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 6372,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Fable 5.2",
+      "modelVersionSlug": "claude-fable-5-2-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 546.3434674499412,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.844754817995749,
+                "minus": 6.410070590151122
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 546.3434674499412,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.844754817995749,
+                "minus": 6.410070590151122
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7496,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7496,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 4 Argon",
+      "modelVersionSlug": "gemini-4-argon",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 535.9912690270537,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.136017459070672,
+                "minus": 6.013146579835279
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 535.9912690270537,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.136017459070672,
+                "minus": 6.013146579835279
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8318,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8318,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-6 Astra",
+      "modelVersionSlug": "gpt-6-astra",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 497.45659442666727,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.925565061957627,
+                "minus": 6.536738104071333
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 497.45659442666727,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.925565061957627,
+                "minus": 6.536738104071333
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7737,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7737,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-6.1 Sol",
+      "modelVersionSlug": "gpt-6.1-sol",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 443.99322411713797,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.542212347017198,
+                "minus": 6.500242817740968
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 443.99322411713797,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.542212347017198,
+                "minus": 6.500242817740968
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8787,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8787,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Opus 5",
+      "modelVersionSlug": "claude-opus-5-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 436.8657020486937,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.379913144050249,
+                "minus": 5.950405069250337
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 436.8657020486937,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.379913144050249,
+                "minus": 5.950405069250337
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9342,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9342,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 14,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 14,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 3.8 Flash",
+      "modelVersionSlug": "gemini-3.8-flash",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 431.66016438815393,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.150992937132401,
+                "minus": 6.176035403206811
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 431.66016438815393,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.150992937132401,
+                "minus": 6.176035403206811
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9084,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9084,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Fable 5.1",
+      "modelVersionSlug": "claude-fable-5-1-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 416.8966640139125,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.317553643783867,
+                "minus": 6.480842193710544
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 416.8966640139125,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.317553643783867,
+                "minus": 6.480842193710544
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9104,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9104,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 14,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 14,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.5",
+      "modelVersionSlug": "gpt-5.5-2026-04-23",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 408.5644989666447,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.478730177862474,
+                "minus": 5.62121175219113
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 408.5644989666447,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.478730177862474,
+                "minus": 5.62121175219113
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10109,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10109,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Opus 5.5",
+      "modelVersionSlug": "claude-opus-5-5-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 392.47643021505235,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.847292785626223,
+                "minus": 6.685327476425414
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 392.47643021505235,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.847292785626223,
+                "minus": 6.685327476425414
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8371,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8371,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 3.1 Pro Preview",
+      "modelVersionSlug": "gemini-3.1-pro-preview",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 383.51192881116526,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.769310293432909,
+                "minus": 5.393116323778713
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 383.51192881116526,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.769310293432909,
+                "minus": 5.393116323778713
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11914,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11914,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-6.1 Terra",
+      "modelVersionSlug": "gpt-6.1-terra",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 371.9549649497329,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.7584244683780526,
+                "minus": 6.354899762730497
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 371.9549649497329,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.7584244683780526,
+                "minus": 6.354899762730497
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9605,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9605,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 3.7 Flash",
+      "modelVersionSlug": "gemini-3.7-flash",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 370.6989255702407,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.347697886265394,
+                "minus": 6.695991707107964
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 370.6989255702407,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.347697886265394,
+                "minus": 6.695991707107964
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8314,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8314,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.6 Sol",
+      "modelVersionSlug": "gpt-5.6-sol",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 355.5846469128263,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 4.935321091953369,
+                "minus": 5.346060430065393
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 355.5846469128263,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 4.935321091953369,
+                "minus": 5.346060430065393
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11110,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11110,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.4",
+      "modelVersionSlug": "gpt-5.4-2026-03-05",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 352.6712863722338,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.14184379500125,
+                "minus": 4.588537778705927
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 352.6712863722338,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.14184379500125,
+                "minus": 4.588537778705927
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 12408,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 12408,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-6 Sol",
+      "modelVersionSlug": "gpt-6-sol",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 335.92367685839565,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.2201816888824055,
+                "minus": 6.167067304323211
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 335.92367685839565,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.2201816888824055,
+                "minus": 6.167067304323211
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9755,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9755,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4.7",
+      "modelVersionSlug": "grok-4.7",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 335.512087269816,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.158464664720668,
+                "minus": 6.203586861388658
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 335.512087269816,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.158464664720668,
+                "minus": 6.203586861388658
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11327,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11327,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Opus 4.8",
+      "modelVersionSlug": "claude-opus-4-8-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 328.19027957860976,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.185980348810176,
+                "minus": 6.195583061537491
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 328.19027957860976,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.185980348810176,
+                "minus": 6.195583061537491
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10531,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10531,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 3.6 Flash",
+      "modelVersionSlug": "gemini-3.6-flash",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 327.4277861506687,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.051090105232561,
+                "minus": 6.16412373785289
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 327.4277861506687,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.051090105232561,
+                "minus": 6.16412373785289
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9797,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9797,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4.6",
+      "modelVersionSlug": "grok-4.6",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 323.6848021218026,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.505030538164874,
+                "minus": 5.808359071593145
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 323.6848021218026,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.505030538164874,
+                "minus": 5.808359071593145
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11420,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11420,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 3.5 Flash",
+      "modelVersionSlug": "gemini-3.5-flash",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 323.40759595603254,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.484454163023429,
+                "minus": 7.431869053939522
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 323.40759595603254,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.484454163023429,
+                "minus": 7.431869053939522
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8087,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8087,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Sonnet 5.5",
+      "modelVersionSlug": "claude-sonnet-5-5-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 322.32865407198415,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.35296592629436,
+                "minus": 6.083375290370725
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 322.32865407198415,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.35296592629436,
+                "minus": 6.083375290370725
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8716,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8716,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.2",
+      "modelVersionSlug": "gpt-5.2-2025-12-11",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 287.517662563542,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.639888948946577,
+                "minus": 5.686517503382447
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 287.517662563542,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.639888948946577,
+                "minus": 5.686517503382447
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11448,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 11448,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Gemini 3 Flash Preview",
+      "modelVersionSlug": "gemini-3-flash-preview",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 283.4888075061458,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.051371856781543,
+                "minus": 5.73556947951846
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 283.4888075061458,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.051371856781543,
+                "minus": 5.73556947951846
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10755,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10755,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "o3",
+      "modelVersionSlug": "o3-2025-04-16",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 271.5305997506342,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.110219814332254,
+                "minus": 6.309314891367251
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 271.5305997506342,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.110219814332254,
+                "minus": 6.309314891367251
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10424,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10424,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Opus 4.6",
+      "modelVersionSlug": "claude-opus-4-6-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 264.0965141807136,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.382057253489222,
+                "minus": 6.098051367041705
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 264.0965141807136,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 5.382057253489222,
+                "minus": 6.098051367041705
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10128,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 10128,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4.5",
+      "modelVersionSlug": "grok-4.5-0708",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 262.8153229309063,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 4.725816051490085,
+                "minus": 5.749447644494182
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 262.8153229309063,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 4.725816051490085,
+                "minus": 5.749447644494182
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 12234,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 12234,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Sonnet 5",
+      "modelVersionSlug": "claude-sonnet-5-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 259.685653239673,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.119729016791553,
+                "minus": 6.23388650621871
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 259.685653239673,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.119729016791553,
+                "minus": 6.23388650621871
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9863,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9863,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Haiku 5.5",
+      "modelVersionSlug": "claude-haiku-5-5",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 257.31534606053947,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.820777437988227,
+                "minus": 6.495139048741066
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 257.31534606053947,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.820777437988227,
+                "minus": 6.495139048741066
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9480,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9480,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Opus 4.7",
+      "modelVersionSlug": "claude-opus-4-7-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 220.47590779937877,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.761693829617798,
+                "minus": 6.184378394202383
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 220.47590779937877,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.761693829617798,
+                "minus": 6.184378394202383
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9021,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9021,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Sonnet 4.6",
+      "modelVersionSlug": "claude-sonnet-4-6-default",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 202.7269531834179,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.5870199064932535,
+                "minus": 7.077112978524639
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 202.7269531834179,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.5870199064932535,
+                "minus": 7.077112978524639
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7998,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7998,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.6 Terra",
+      "modelVersionSlug": "gpt-5.6-terra",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 198.089955621061,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.194568871883291,
+                "minus": 6.76585983399724
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 198.089955621061,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.194568871883291,
+                "minus": 6.76585983399724
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9101,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9101,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4.20 Reasoning",
+      "modelVersionSlug": "grok-4.20-0309-reasoning",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 194.480327898915,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.211024831999595,
+                "minus": 6.437306136145679
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 194.480327898915,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.211024831999595,
+                "minus": 6.437306136145679
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8506,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8506,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4",
+      "modelVersionSlug": "grok-4-0709",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 186.8300743412559,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 23.941468743174653,
+                "minus": 25.476394362090502
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 186.8300743412559,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 23.941468743174653,
+                "minus": 25.476394362090502
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 694,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 694,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 3,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 3,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Claude Sonnet 4.5",
+      "modelVersionSlug": "claude-sonnet-4-5-20250929",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 177.07794401631122,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.475928094654762,
+                "minus": 7.221182812798759
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 177.07794401631122,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.475928094654762,
+                "minus": 7.221182812798759
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7568,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7568,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-6 Luna",
+      "modelVersionSlug": "gpt-6-luna",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 171.24238474368462,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.441655842721104,
+                "minus": 6.934679284530034
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 171.24238474368462,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.441655842721104,
+                "minus": 6.934679284530034
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8370,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 8370,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.6 Luna",
+      "modelVersionSlug": "gpt-5.6-luna",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 167.91485887695512,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.417276701873618,
+                "minus": 7.090232807106531
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 167.91485887695512,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.417276701873618,
+                "minus": 7.090232807106531
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9484,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 9484,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5 mini",
+      "modelVersionSlug": "gpt-5-mini-2025-08-07",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 158.78459022435356,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 7.097584426850091,
+                "minus": 6.787874829005716
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 158.78459022435356,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 7.097584426850091,
+                "minus": 6.787874829005716
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7751,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7751,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4.3",
+      "modelVersionSlug": "grok-4.3",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 152.5924614782399,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 7.7618857954958,
+                "minus": 8.014489650891818
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 152.5924614782399,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 7.7618857954958,
+                "minus": 8.014489650891818
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7245,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7245,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "GPT-5.4 mini",
+      "modelVersionSlug": "gpt-5.4-mini-2026-03-17",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 143.43999134308854,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.6147889975173655,
+                "minus": 7.066237985759557
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 143.43999134308854,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 6.6147889975173655,
+                "minus": 7.066237985759557
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7878,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 7878,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 15,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "Grok 4.1 Fast Reasoning",
+      "modelVersionSlug": "grok-4.1-fast-reasoning",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 139.4016228297454,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 20.68063253140923,
+                "minus": 19.953094003963315
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 139.4016228297454,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 20.68063253140923,
+                "minus": 19.953094003963315
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 876,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 876,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 5,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 5,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    },
+    {
+      "modelVersionName": "DeepSeek V3.2",
+      "modelVersionSlug": "deepseek-v3.2",
+      "taskResults": [
+        {
+          "benchmarkTaskName": "Score",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 0,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 27.388502206505652,
+                "minus": 31.430315793882045
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": true,
+              "value": 0,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "unevenConfidenceInterval": {
+                "plus": 27.388502206505652,
+                "minus": 31.430315793882045
+              },
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Matches Played",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 438,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 438,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        },
+        {
+          "benchmarkTaskName": "Games Covered",
+          "benchmarkTaskSlug": "",
+          "taskVersion": 1,
+          "result": {
+            "hasNumericResult": true,
+            "numericResultNullable": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 6,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "hasNumericResultPrivate": false,
+            "hasNumericResultPublic": false,
+            "hasEvaluationDate": true,
+            "taskVersionId": 0,
+            "hasTaskVersionId": false,
+            "numericResult": {
+              "hasUnevenConfidenceInterval": false,
+              "value": 6,
+              "confidenceInterval": 0,
+              "hasConfidenceInterval": false,
+              "standardDeviation": 0,
+              "hasStandardDeviation": false
+            },
+            "booleanResult": false,
+            "hasBooleanResult": false,
+            "customAdditionalResults": [],
+            "evaluationDate": "2026-11-12T17:14:24.8808889Z",
+            "resultCase": "numericResult"
+          },
+          "displayType": "counts"
+        }
+      ],
+      "candidateClass": "modelVersion",
+      "modelVersionConfigName": "",
+      "hasModelVersionConfigName": false,
+      "modelVersionConfigSlug": "",
+      "hasModelVersionConfigSlug": false,
+      "agentName": "",
+      "hasAgentName": false,
+      "agentSlug": "",
+      "hasAgentSlug": false,
+      "harnessName": "",
+      "hasHarnessName": false,
+      "harnessSlug": "",
+      "hasHarnessSlug": false
+    }
+  ]
+}

@@ -9,7 +9,7 @@ function date(html){return html.match(/<div class="lb-result-date">([\s\S]*?)<\/
 test('every track has a sourced classification independent of its score snapshot',()=>{
  assert.deepEqual(data.boardMetadata,metadata);assert.deepEqual(Object.keys(metadata).sort(),data.boards.map(b=>b.id).sort());
  const counts={};for(const [id,m] of Object.entries(metadata)){counts[m.kind]=(counts[m.kind]||0)+1;assert.ok(['continuous','seasonal','historical','reference'].includes(m.kind));assert.match(m.evidenceUrl,/^https:\/\//);assert.ok(m.reason.zh&&m.reason.en);assert.match(m.reviewedAt,/^\d{4}-\d{2}-\d{2}$/);}
- const active=data.boards.find(b=>b.id==='textarena-balanced').entries.some(e=>e.context[0].value.en==='Active');assert.deepEqual(counts,{continuous:14+Number(active),reference:8,historical:8-Number(active),seasonal:8});assert.equal(metadata['textarena-balanced'].kind,active?'continuous':'historical');
+ const active=data.boards.find(b=>b.id==='textarena-balanced').entries.some(e=>e.context[0].value.en==='Active'),sc2Ids=data.sources.find(s=>s.id==='sc2').boardIds;assert.deepEqual(counts,{continuous:14+Number(active),reference:8,historical:8-Number(active),seasonal:sc2Ids.length+1});for(const id of [...sc2Ids,'arc-agi3-2026'])assert.equal(metadata[id].kind,'seasonal');assert.equal(metadata['textarena-balanced'].kind,active?'continuous':'historical');
 });
 test('prominent dates retain their meaning and never fall back to Atlas collection dates',()=>{
  assert.match(date(render('balrog-llm')),/最近提交/);assert.match(date(render('balrog-llm')),/2026-09-20/);assert.doesNotMatch(date(render('balrog-llm')),/2026-11-01/);

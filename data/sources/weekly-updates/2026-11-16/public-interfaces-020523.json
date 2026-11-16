@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+  "scope": "Kaggle Game Arena five tracks and TextArena Balanced Subset; not the entire weekly stream",
+  "status": "partial",
+  "sources": [
+    {
+      "source": "game-arena",
+      "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+      "status": "failed",
+      "reason": "Missing or duplicate source capture",
+      "oldDataPreserved": true
+    },
+    {
+      "source": "chess-text",
+      "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+      "status": "failed",
+      "reason": "Missing or duplicate source capture",
+      "oldDataPreserved": true
+    },
+    {
+      "source": "go",
+      "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+      "status": "failed",
+      "reason": "Missing or duplicate source capture",
+      "oldDataPreserved": true
+    },
+    {
+      "source": "poker-heads-up",
+      "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+      "status": "failed",
+      "reason": "Missing or duplicate source capture",
+      "oldDataPreserved": true
+    },
+    {
+      "source": "werewolf",
+      "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+      "status": "failed",
+      "reason": "Missing or duplicate source capture",
+      "oldDataPreserved": true
+    },
+    {
+      "source": "textarena",
+      "checkedAt": "2026-11-16T02:05:23.290861+00:00",
+      "status": "failed",
+      "reason": "Missing or duplicate source capture",
+      "oldDataPreserved": true
+    }
+  ]
+}

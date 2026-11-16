@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/release-manifest.json",
+    "startedAt": "2026-11-16T02:09:26.012737+00:00",
+    "status": 200,
+    "contentType": "application/json",
+    "sha256": "4be0a1191a38b15adcff9d44d926babf91e419adbeeacefd21e820328fea5058",
+    "bytes": 268598,
+    "retrievedAt": "2026-11-16T02:09:27.279952+00:00"
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/leaderboard.csv",
+    "startedAt": "2026-11-16T02:09:26.013002+00:00",
+    "status": 200,
+    "contentType": "text/csv; charset=utf-8",
+    "sha256": "da563fd5a9c9e2a8c05729e0f8c1273aa4bb965077b8efc838914a92af8d2488",
+    "bytes": 7929989,
+    "retrievedAt": "2026-11-16T02:09:28.876309+00:00"
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/data-dictionary",
+    "startedAt": "2026-11-16T02:09:26.013080+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "152edc35735e3929246d65bb46508f56bb7e3f59d31496ac284d313f06e50444",
+    "bytes": 74810,
+    "retrievedAt": "2026-11-16T02:09:26.989264+00:00"
+  },
+  {
+    "url": "https://chessbench.org/methodology",
+    "startedAt": "2026-11-16T02:09:26.013126+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "8aee5404502fbec2e5566237f0b12532368aa78c847c682575dc5d8311cd9120",
+    "bytes": 25477,
+    "retrievedAt": "2026-11-16T02:09:26.852015+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/v3.2.0/README.md",
+    "startedAt": "2026-11-16T02:09:26.013164+00:00",
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "sha256": "29c9ac0e91b859739bb267c1f8906803bab45311b1b4cbecfeb7d37196886876",
+    "bytes": 5583,
+    "retrievedAt": "2026-11-16T02:09:26.762977+00:00"
+  },
+  {
+    "url": "https://openspiel.readthedocs.io/en/latest/api_reference.html",
+    "startedAt": "2026-11-16T02:09:26.013199+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "99c0e96a5c3fedfacaf38b6dbafd298f3ddfcb8834c92598adfd03dc2e53cdfb",
+    "bytes": 45509,
+    "retrievedAt": "2026-11-16T02:09:27.912584+00:00"
+  },
+  {
+    "url": "https://github.com/google-deepmind/open_spiel/blob/master/docs/api_reference.md",
+    "startedAt": "2026-11-16T02:09:26.763048+00:00",
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "d9cc63b93d13bb4a0f611bf17a3b281f0ae4ae9c463522e6cf518b55ac773e8c",
+    "bytes": 302784,
+    "retrievedAt": "2026-11-16T02:09:29.098963+00:00"
+  }
+]

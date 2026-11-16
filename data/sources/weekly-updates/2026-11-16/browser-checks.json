@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-11-16T02:21:05.281Z",
+  "results": [
+    {
+      "id": "kaggle-game-arena",
+      "lang": "zh",
+      "width": 1440,
+      "heading": "Kaggle Game Arena\n持续更新\n成绩数据更新\n2026-11-12 UTC\n\n比较模型在多种策略游戏中的综合对战表现，结合单项成绩分析能力差异。\n\n维护方 · Kaggle / Google DeepMind\n原榜 ↗\n评测说明\n\nGame Arena · 综合榜 · 官方模型版本",
+      "date": "成绩数据更新\n2026-11-12 UTC",
+      "rows": 42,
+      "tracks": [
+        {
+          "id": "kaggle-game-arena",
+          "selected": true
+        },
+        {
+          "id": "kaggle-chess",
+          "selected": false
+        },
+        {
+          "id": "kaggle-go",
+          "selected": false
+        },
+        {
+          "id": "kaggle-poker",
+          "selected": false
+        },
+        {
+          "id": "kaggle-werewolf",
+          "selected": false
+        }
+      ],
+      "overflow": false,
+      "screenshotSha256": "530734189c11ce4e9930e152f2efdb16bb5bcba5cd26fc9adc08a82c2e1a1e15"
+    },
+    {
+      "id": "duellab-gamebench2",
+      "lang": "zh",
+      "width": 1440,
+      "heading": "DuelLab GameBench 2\n持续更新\n成绩数据更新\n2026-11-14 UTC\n\n研究从规则理解到策略代码生成的可靠性与对战能力。\n\n维护方 · DuelLab\n原榜 ↗\n评测说明\n\nGameBench 2 · 8 个游戏 · 生成策略程序",
+      "date": "成绩数据更新\n2026-11-14 UTC",
+      "rows": 50,
+      "tracks": [
+        {
+          "id": "duellab-gamebench2",
+          "selected": true
+        },
+        {
+          "id": "duellab-variants",
+          "selected": false
+        },
+        {
+          "id": "duellab-baseline",
+          "selected": false
+        },
+        {
+          "id": "duellab-balanced",
+          "selected": false
+        },
+        {
+          "id": "duellab-intensive",
+          "selected": false
+        }
+      ],
+      "overflow": false,
+      "screenshotSha256": "6629154a95f8c14772fcfeb1e528c5ef412fc381ecfbb600fdb1626dba753ba4"
+    },
+    {
+      "id": "duellab-gamebench2",
+      "interaction": "Pagination page 2",
+      "rows": 50
+    },
+    {
+      "id": "sc2-division-9",
+      "lang": "en",
+      "width": 1440,
+      "heading": "SC2 AI Arena\nSeasonal\nResults updated\nLatest match date unverified\n\nCompare sustained policy development, resource management and full RTS bot performance.\n\nMaintainer · AI Arena community\nSource ↗\nScores · AI Arena Recap ↗\nEvaluation protocol\n\n2026 Season 2 · Division 9 · Full-bot matches",
+      "date": "Results updated\nLatest match date unverified",
+      "rows": 20,
+      "tracks": [
+        {
+          "id": "sc2-ai-arena",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-2",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-3",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-4",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-5",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-6",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-7",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-8",
+          "selected": false
+        },
+        {
+          "id": "sc2-division-9",
+          "selected": true
+        }
+      ],
+      "overflow": false,
+      "screenshotSha256": "165b4de2ae4927f1bfc0025f8389f715b9e7aaaceee0065baddc62460834fbd5"
+    },
+    {
+      "id": "textarena-balanced",
+      "lang": "zh",
+      "width": 1440,
+      "heading": "TextArena · Balanced\n历史榜单\n成绩更新时间\n来源未公布\n\n比较模型通过文字规则、状态与行动进行多游戏对战的能力。\n\n维护方 · TextArena · Balanced · 项目 / 竞赛维护方\n原榜 ↗\n评测说明\n\n多游戏文字对战",
+      "date": "成绩更新时间\n来源未公布",
+      "rows": 21,
+      "tracks": [],
+      "overflow": false,
+      "screenshotSha256": "7d743400d8254520ed44707c5ecf5b4033ff9a78f5223803ea8e2434496d10c6"
+    },
+    {
+      "id": "kaggle-go",
+      "lang": "zh",
+      "width": 390,
+      "heading": "Kaggle Game Arena\n持续更新\n成绩数据更新\n2026-11-12 UTC\n\n评测局部战术、全局布局与规则约束下的逐步决策。\n\n维护方 · Kaggle / Google DeepMind\n原榜 ↗\n评测说明\n\nGame Arena · 围棋 · 官方模型版本",
+      "date": "成绩数据更新\n2026-11-12 UTC",
+      "rows": 39,
+      "tracks": [
+        {
+          "id": "kaggle-game-arena",
+          "selected": false
+        },
+        {
+          "id": "kaggle-chess",
+          "selected": false
+        },
+        {
+          "id": "kaggle-go",
+          "selected": true
+        },
+        {
+          "id": "kaggle-poker",
+          "selected": false
+        },
+        {
+          "id": "kaggle-werewolf",
+          "selected": false
+        }
+      ],
+      "overflow": false,
+      "screenshotSha256": "a85b7cc4eaa1fe8b2749214b9a33d5eaea1db430303cf4cb1f896fe9a81afbae"
+    },
+    {
+      "view": "catalog",
+      "titles": [],
+      "nextScheduledAt": "2026-11-23T02:00:00Z"
+    }
+  ],
+  "pageErrors": [],
+  "finalMobileVerification": {
+    "width": 390,
+    "scroll": 390,
+    "navDirection": "row",
+    "rows": 39,
+    "tableScrolls": true,
+    "sourceSwitch": true,
+    "trackSwitch": true,
+    "pageOverflowAfterSwitch": false
+  }
+}

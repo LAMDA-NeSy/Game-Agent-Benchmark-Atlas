@@ -1,0 +1,221 @@
+[
+  {
+    "source": "leaderboard-table-LLM",
+    "url": "https://balrogai.com/",
+    "retrievedAt": "2026-11-16T02:07:37.360116+00:00",
+    "sha256": "9d14a3ad953686cc3ce03ef5b73e8bdcbc5dc4f464299449556d1107cd99deec",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 40,
+    "comparedTableSha256": "a56440541e4473309eac32c93f9e4772beec7ba71fdbdc933343e066baba9c45",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "leaderboard-table-VLM",
+    "url": "https://balrogai.com/",
+    "retrievedAt": "2026-11-16T02:07:37.360116+00:00",
+    "sha256": "9d14a3ad953686cc3ce03ef5b73e8bdcbc5dc4f464299449556d1107cd99deec",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 11,
+    "comparedTableSha256": "9a20828b5e236d4383e97ab7c2cad149a792b02d76fa5bbb935242429030aabc",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "performance-table-leaderboard",
+    "url": "https://krafton-ai.github.io/orak-leaderboard/",
+    "retrievedAt": "2026-11-16T02:07:36.964236+00:00",
+    "sha256": "3ada8f0f812ba3876e5d80ac053b79531cd463f4cfae57c9ef45c834b5fb0953",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 21,
+    "comparedTableSha256": "83c0debf067cb500e9f09bf16c7d503d76d9ea52b660c147f710c6245a27c105",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "performance-table-arena",
+    "url": "https://krafton-ai.github.io/orak-leaderboard/",
+    "retrievedAt": "2026-11-16T02:07:36.964236+00:00",
+    "sha256": "3ada8f0f812ba3876e5d80ac053b79531cd463f4cfae57c9ef45c834b5fb0953",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 8,
+    "comparedTableSha256": "3df0574692c17f1a55866d5aed8d12308861154477335668e01a1268985e1e7a",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "lmgame-rendered",
+    "url": "https://lmgame-lmgame-bench.hf.space/",
+    "retrievedAt": "2026-11-16T02:07:42.520443+00:00",
+    "sha256": "0be8f7524de936098bee6625b35982f1f4613550e71a2d591a1bd2ac929f3b7d",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 25,
+    "comparedTableSha256": "79ae61a54db3189c3f4a202a77e56fcfb90dbd3b3ed54f8e132f68404a4c47ef",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "vgbench",
+    "url": "https://antimlabs.com/vgbench",
+    "retrievedAt": "2026-11-16T02:07:41.781190+00:00",
+    "sha256": "3c762b63bf61e1f9c7079783ec0b09574394d7a6efddb1b95cb4447a75e7a37e",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 4,
+    "comparedTableSha256": "881c7d629f2f1217ed5d9f1f944529b9858dc3982462c1aa4d682d7cda36c0eb",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "gamebot",
+    "url": "https://visual-ai.github.io/gamebot/",
+    "retrievedAt": "2026-11-16T02:07:41.615466+00:00",
+    "sha256": "83d03900190eaff54964bbecf0307f3209287af2a87ffecc483f36e045871db0",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 18,
+    "comparedTableSha256": "6d7efd82e42e751e79c0648f7422aa1dc9b2ed11620fb7fb19e7b928c3976680",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "procgen-generalization",
+    "url": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition/leaderboards?challenge_leaderboard_extra_id=469&challenge_round_id=662",
+    "retrievedAt": "2026-11-16T02:07:44.325651+00:00",
+    "sha256": "dd246c0e4a2b18a39d5fe4f22e1fa0621514fd91b96275b4fa3cdb19b7e5904e",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 12,
+    "comparedTableSha256": "b55c2004008fcc9fc909c0c95261faba8a571ea18c80da7b3bbdc4a6f47be29c",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [
+      7
+    ],
+    "excludedColumnReason": "Decorative submission-trend chart/loading placeholder only; every score and date column compared."
+  },
+  {
+    "source": "nethack-overall",
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-the-nethack-challenge/leaderboards?challenge_leaderboard_extra_id=969&challenge_round_id=911",
+    "retrievedAt": "2026-11-16T02:07:44.038074+00:00",
+    "sha256": "47acf44bba1a5c8e1a17c20619676ce3697e30ee7b859016c6fba77cda828cb6",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 18,
+    "comparedTableSha256": "e22c01338568846c5bc42183cb9902240eb24f0a34526c3a244735cb466e555f",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [
+      10
+    ],
+    "excludedColumnReason": "Decorative submission-trend chart/loading placeholder only; every score and date column compared."
+  },
+  {
+    "source": "meltingpot-generalization",
+    "url": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023/leaderboards?challenge_leaderboard_extra_id=1319&challenge_round_id=1295",
+    "retrievedAt": "2026-11-16T02:07:44.583539+00:00",
+    "sha256": "1663c86ae9d4b3f311b562162be17eca427e00178df0b746fdf4a6140cb22185",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 26,
+    "comparedTableSha256": "87f696ed69ec044225239222390767dd8c48d1a80c5e0b099190fb17a582a86c",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [
+      7
+    ],
+    "excludedColumnReason": "Decorative submission-trend chart/loading placeholder only; every score and date column compared."
+  },
+  {
+    "source": "minerl",
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition/leaderboards",
+    "retrievedAt": "2026-11-16T02:07:44.792033+00:00",
+    "sha256": "82e5ef91645d1f015d49690ac23c5e29d9762069a8201a2f5f929487a9e5de6a",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 13,
+    "comparedTableSha256": "8923e7daf98bd4cf69169a15a4b4887125abcfa26b6d324785d5aed2aa0544ab",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [
+      7
+    ],
+    "excludedColumnReason": "Decorative submission-trend chart/loading placeholder only; every score and date column compared."
+  },
+  {
+    "source": "tales-table-1",
+    "url": "https://microsoft.github.io/tale-suite/",
+    "retrievedAt": "2026-11-16T02:07:39.674859+00:00",
+    "sha256": "6e4c1399002c2c15140bb1eaf5398b2078be746da99f91a92265c57d89776e7e",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 41,
+    "comparedTableSha256": "aa7f392d6515e0bfafa8d54e87219431cf2cb6a08ababfe3027de1457484b66f",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "tales-table-2",
+    "url": "https://microsoft.github.io/tale-suite/",
+    "retrievedAt": "2026-11-16T02:07:39.674859+00:00",
+    "sha256": "6e4c1399002c2c15140bb1eaf5398b2078be746da99f91a92265c57d89776e7e",
+    "status": "unchanged",
+    "tableRowsIncludingHeader": 41,
+    "comparedTableSha256": "9b9cdda1c76cdf27d8278648536c3b2610e3168077355d778bb8e62de57ca864",
+    "normalization": "HTML text whitespace only",
+    "excludedColumns": [],
+    "excludedColumnReason": null
+  },
+  {
+    "source": "ChessBench",
+    "url": "https://chessbench.org/data/leaderboard.json",
+    "retrievedAt": "2026-11-16T02:07:40.469410+00:00",
+    "sha256": "37cfb49df0d5b3797fb72e1bf347f5a3e4589061a62d18a2759bb44f39f001ea",
+    "status": "unchanged",
+    "excludedFields": [
+      "retrievedAt"
+    ],
+    "verifiedFields": "All remaining fields, including all model/setup results, updatedAt, units and protocol.",
+    "comparedPayloadSha256": "852ee21f6bcc4c160262dc1b187fbd696ac8d56845601994898fb826ee67c600"
+  },
+  {
+    "source": "StarSkirmish",
+    "url": "https://starskirmish.com/bench/v0-2/data.js?v=967d33a",
+    "retrievedAt": "2026-11-16T02:07:38.500614+00:00",
+    "sha256": "2744d315ce7e0840ebc28bf2b7ce75617c102e11ae83c13152a10b2d22e4fa9b",
+    "status": "unchanged",
+    "comparison": "Entire response byte-identical to previous fresh check."
+  },
+  {
+    "source": "PGG",
+    "url": "https://raw.githubusercontent.com/lechmazur/pgg_bench/main/README.md",
+    "retrievedAt": "2026-11-16T02:07:45.231908+00:00",
+    "sha256": "865184383e0ea5bd2cc1c4b640427043a728f855421a3f1047b7bfa5c2b48f7f",
+    "status": "unchanged",
+    "comparison": "Entire response byte-identical to previous fresh check."
+  },
+  {
+    "source": "PokeAgent battles",
+    "url": "https://pokeagent.github.io/leaderboard/track1_qualifying.json",
+    "retrievedAt": "2026-11-16T02:07:46.121341+00:00",
+    "sha256": "06dbadf75322ea32ac58c9202df2297667bb46420498669410985022d5d3677d",
+    "status": "unchanged",
+    "comparison": "Entire response byte-identical to previous fresh check."
+  },
+  {
+    "source": "PokeAgent speedrunning",
+    "url": "https://pokeagent.github.io/leaderboard/speedrunning.json",
+    "retrievedAt": "2026-11-16T02:07:46.017914+00:00",
+    "sha256": "52d9620c26725249683727bba00f3faaa250fe224dc9d5d89566d56ef0e8ff65",
+    "status": "unchanged",
+    "comparison": "Entire response byte-identical to previous fresh check."
+  },
+  {
+    "source": "ARC-AGI-3 public competition standings",
+    "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard",
+    "retrievedAt": "2026-11-16T02:08:17.836Z",
+    "status": "unchanged",
+    "teamCount": 4926,
+    "scoreRows": 4926,
+    "comparison": "All public leaderboard rows and team ID/name/submissionCount/lastSubmissionDate fields match accepted capture.",
+    "comparedPayloadSha256": "a68b03211d2f18ff77fc8ee63a3e756ba2f4c9518e127f20343058ead144874b",
+    "scope": "Public standings, not the final competition results."
+  }
+]

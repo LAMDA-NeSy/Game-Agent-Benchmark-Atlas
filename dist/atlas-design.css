@@ -628,6 +628,20 @@ body[data-view=arena] .shared-filter-tag .lb-type-filters b { font-size:11px; fo
 body[data-view=arena] .lb-controls { align-items:flex-start; }
 body[data-view=arena] .lb-controls>.shared-filter-tag { min-width:220px; }
 
+/* Keep wide score tables inside their scroller and controls within the viewport. */
+body[data-view=arena] .lb-table-wrap { position:relative; }
+@media (max-width:1100px) {
+ body[data-view=arena] .lb-controls { flex-wrap:wrap; }
+}
+@media (max-width:760px) {
+ body[data-view=arena] .official-leaderboards { grid-template-columns:minmax(0,1fr); gap:18px; }
+ body[data-view=arena] .lb-nav { position:static; max-height:none; overflow:visible; }
+ body[data-view=arena] .lb-nav-list { display:flex; flex-direction:row; gap:4px; overflow-x:auto; padding-bottom:6px; }
+ body[data-view=arena] #arena-content .official-leaderboards .lb-nav-list button { flex:none; width:auto; }
+ body[data-view=arena] .lb-controls>.shared-filter-tag { min-width:0; max-width:100%; }
+ body[data-view=arena] .lb-table-meta,body[data-view=arena] .lb-pagination { flex-wrap:wrap; }
+}
+
 /* Horizontal filters overlay the results instead of moving them down. */
 .shared-filter-tag { overflow:visible; position:relative; }
 .shared-filter-tag .filter-tag-body { position:absolute; top:calc(100% + 6px); left:0; z-index:120; width:310px; max-height:360px; overflow:auto; background:#fff; border:1px solid #b9cedb; border-radius:8px; box-shadow:0 8px 28px #203c521c; padding:12px; }

@@ -1,0 +1,48 @@
+{
+  "scheduledAt": "2026-11-16T02:00:00Z",
+  "checkedOn": "2026-11-16",
+  "streams": {
+    "leaderboards": {
+      "status": "complete",
+      "report": "leaderboard-checks.json",
+      "completedAt": "2026-11-16T02:18:18.996722+00:00"
+    },
+    "benchmarks": {
+      "status": "complete",
+      "report": "benchmark-checks.json",
+      "completedAt": "2026-11-16T02:18:18.996722+00:00"
+    }
+  },
+  "evidence": [
+    "retrievals.json",
+    "retrievals-extra.json",
+    "public-interfaces-020631.json",
+    "accepted-score-updates.json",
+    "score-table-checks.json",
+    "protocol-checks.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "command": "npm run check",
+    "tests": 63,
+    "failed": 0,
+    "initialFailures": "Six assertions pinned old counts/dates. Replaced with accepted-source CSV checks, division membership checks, unique track ownership and source timestamp checks; rerun passed.",
+    "browserChecks": [
+      "Desktop Chinese Kaggle unified: 42 models, result date 2026-11-12",
+      "Desktop Chinese DuelLab: 113 models, 50 rows on page 1 and page 2, result date 2026-11-14; protocol toggle works",
+      "Desktop English SC2: division 9 selected, nine division options, 20 rows, unknown result date kept distinct from mirror sync time",
+      "TextArena Balanced: 21 historical standard-model rows, prior accepted scores preserved",
+      "390px mobile Go: 39 rows; page width equals viewport, only table and source navigation scroll horizontally; source and track switching work",
+      "Published local schedule: both streams next scheduled 2026-11-23T02:00:00Z"
+    ],
+    "uiFix": "Narrow screens now stack leaderboard navigation above results; controls wrap, and wide tables scroll within their container. Desktop layout retained.",
+    "pageErrors": 0,
+    "visualReview": "Inspected DuelLab and SC2 desktop screenshots and final Go mobile screenshot.",
+    "testLogSha256": "130bc0bbe37d4fc9a7e064539289727b15501d19f7fbe875a5a6f82751cef9e0"
+  },
+  "publication": {
+    "target": "GitHub Pages",
+    "workflow": ".github/workflows/pages.yml",
+    "verification": "Verify the push workflow and live artifacts for the commit containing this report."
+  }
+}

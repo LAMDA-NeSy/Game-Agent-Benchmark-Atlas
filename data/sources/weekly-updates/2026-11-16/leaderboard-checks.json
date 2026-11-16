@@ -1,0 +1,74 @@
+{
+  "status": "complete",
+  "sourceCount": 19,
+  "checkedSourceIds": [
+    "kaggle",
+    "duellab",
+    "chessbench",
+    "starskirmish",
+    "sc2",
+    "arc",
+    "balrog",
+    "tales",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "updated": [
+    "Kaggle Game Arena unified / chess / go",
+    "DuelLab GameBench 2",
+    "SC2 AI Arena 2026 Season 2"
+  ],
+  "unchanged": [
+    "Kaggle poker / werewolf",
+    "TextArena Balanced Subset",
+    "ChessBench",
+    "StarSkirmish",
+    "ARC-AGI-3 public standings",
+    "BALROG",
+    "TALES",
+    "Orak",
+    "LMGame-Bench",
+    "VideoGameBench",
+    "GAMEBoT",
+    "Procgen 2020",
+    "NetHack 2021",
+    "MineRL 2021",
+    "Melting Pot 2023",
+    "PGG",
+    "PokeAgent 2025"
+  ],
+  "sourceNotices": [
+    {
+      "source": "ARC-AGI-3",
+      "notice": "Competition ended; final results scheduled for 2026-12-04. Accepted public scores and score dates remain unchanged.",
+      "url": "https://arcprize.org/competitions/2026/arc-agi-3",
+      "retrievedAt": "2026-11-16T02:07:39.966425+00:00",
+      "sha256": "e13cee087bb13e625e15a55470bb467608fbc76334b688e52a4a1182456a5f28"
+    }
+  ],
+  "publicInterfaceReport": "public-interfaces-020631.json",
+  "acceptedChanges": "accepted-score-updates.json",
+  "comparisonEvidence": "score-table-checks.json",
+  "protocolEvidence": "protocol-checks.json",
+  "unresolved": [],
+  "resolvedFailures": [
+    {
+      "report": "public-interfaces-020523.json",
+      "reason": "Initial restricted browser collection returned no captures. Retried with authorized browser execution in a fresh signed-out session; all six sources succeeded. This was not classified as an upstream source outage."
+    }
+  ],
+  "scopeNotes": [
+    "PokeAgent supplementary replay host was not used as a score source; official score payloads and both track protocols were checked.",
+    "Source check times are audit fields; unchanged accepted captures, result dates and score rows were preserved.",
+    "No client credentials, authentication headers or API keys were extracted or stored."
+  ]
+}

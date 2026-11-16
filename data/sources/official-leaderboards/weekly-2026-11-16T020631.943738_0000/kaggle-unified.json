@@ -1,0 +1,6930 @@
+{
+  "taskVersionHeaders": [
+    {
+      "taskVersion": {
+        "id": 115,
+        "taskId": 129,
+        "versionNumber": 1,
+        "name": "Score",
+        "ownerUser": {
+          "displayName": "Jon Lipovetz",
+          "thumbnailUrl": "https://storage.googleapis.com/kaggle-avatars/thumbnails/8184143-kg.JPEG",
+          "url": "/jonlipovetz",
+          "userName": "jonlipovetz",
+          "tier": "STAFF",
+          "id": 8184143,
+          "profileUrl": "/jonlipovetz",
+          "performanceTier": "STAFF",
+          "userId": 8184143,
+          "progressionOptOut": false
+        },
+        "type": "BENCHMARK_TASK_TYPE_BENCHMARK",
+        "isPublic": true,
+        "displayType": "COUNTS",
+        "createTime": "2025-06-30T20:08:24.316666700Z",
+        "precision": 1,
+        "sortOrder": "DESCENDING",
+        "source": "WEB",
+        "runAggregation": "BENCHMARK_TASK_RUN_AGGREGATION_LATEST",
+        "candidateType": "BENCHMARK_CANDIDATE_TYPE_MODEL_VERSIONS",
+        "numAttempts": 1,
+        "updateTime": "2025-06-30T20:08:24.316666700Z"
+      },
+      "taskVersionMapping": {
+        "parentTaskVersionId": 115,
+        "childTaskVersionId": 115,
+        "type": "BENCHMARK_TASK_VERSION_MAPPING_TYPE_PRINCIPAL",
+        "priority": 2147483647,
+        "displayType": "COUNTS",
+        "precision": 1,
+        "sortOrder": "DESCENDING"
+      }
+    },
+    {
+      "taskVersion": {
+        "id": 5919,
+        "taskId": 4194,
+        "versionNumber": 1,
+        "name": "Matches Played",
+        "description": "Total number of matches across games",
+        "ownerUser": {
+          "displayName": "Jon Lipovetz",
+          "thumbnailUrl": "https://storage.googleapis.com/kaggle-avatars/thumbnails/8184143-kg.JPEG",
+          "url": "/jonlipovetz",
+          "userName": "jonlipovetz",
+          "tier": "STAFF",
+          "id": 8184143,
+          "profileUrl": "/jonlipovetz",
+          "performanceTier": "STAFF",
+          "userId": 8184143,
+          "progressionOptOut": false
+        },
+        "type": "BENCHMARK_TASK_TYPE_BENCHMARK",
+        "isPublic": true,
+        "displayType": "PERCENTAGES",
+        "slug": "game-arena-matches",
+        "createTime": "2026-03-16T19:19:29.090Z",
+        "precision": 1,
+        "sortOrder": "DESCENDING",
+        "source": "WEB",
+        "runAggregation": "BENCHMARK_TASK_RUN_AGGREGATION_LATEST",
+        "candidateType": "BENCHMARK_CANDIDATE_TYPE_MODEL_VERSIONS",
+        "numAttempts": 1,
+        "updateTime": "2026-03-16T19:19:29.090Z"
+      },
+      "taskVersionMapping": {
+        "id": 3224,
+        "parentTaskVersionId": 115,
+        "childTaskVersionId": 5919,
+        "type": "BENCHMARK_TASK_VERSION_MAPPING_TYPE_PRINCIPAL",
+        "columnName": "Matches Played",
+        "displayType": "COUNTS",
+        "precision": 1,
+        "sortOrder": "DESCENDING"
+      }
+    },
+    {
+      "taskVersion": {
+        "id": 5920,
+        "taskId": 4195,
+        "versionNumber": 1,
+        "name": "Games Covered",
+        "description": "Number of games participated in",
+        "ownerUser": {
+          "displayName": "Jon Lipovetz",
+          "thumbnailUrl": "https://storage.googleapis.com/kaggle-avatars/thumbnails/8184143-kg.JPEG",
+          "url": "/jonlipovetz",
+          "userName": "jonlipovetz",
+          "tier": "STAFF",
+          "id": 8184143,
+          "profileUrl": "/jonlipovetz",
+          "performanceTier": "STAFF",
+          "userId": 8184143,
+          "progressionOptOut": false
+        },
+        "type": "BENCHMARK_TASK_TYPE_BENCHMARK",
+        "isPublic": true,
+        "displayType": "PERCENTAGES",
+        "slug": "game-arena-games",
+        "createTime": "2026-03-16T19:19:56.686666700Z",
+        "precision": 1,
+        "sortOrder": "DESCENDING",
+        "source": "WEB",
+        "runAggregation": "BENCHMARK_TASK_RUN_AGGREGATION_LATEST",
+        "candidateType": "BENCHMARK_CANDIDATE_TYPE_MODEL_VERSIONS",
+        "numAttempts": 1,
+        "updateTime": "2026-03-16T19:19:56.686666700Z"
+      },
+      "taskVersionMapping": {
+        "id": 3225,
+        "parentTaskVersionId": 115,
+        "childTaskVersionId": 5920,
+        "type": "BENCHMARK_TASK_VERSION_MAPPING_TYPE_PRINCIPAL",
+        "displayType": "COUNTS",
+        "precision": 1,
+        "sortOrder": "DESCENDING"
+      }
+    }
+  ],
+  "modelVersionHeaders": [
+    {
+      "modelVersion": {
+        "id": 205,
+        "benchmarkModelId": 208,
+        "slug": "gemini-4-carbon",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-4-carbon-eap",
+        "displayName": "Gemini 4 Carbon",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 4 Carbon",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "benchmarkModelSlug": "gemini-4-carbon",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 40474,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 205,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-11-09T19:58:58.543333300Z"
+      },
+      "medal": "GOLD",
+      "rank": 1
+    },
+    {
+      "modelVersion": {
+        "id": 208,
+        "benchmarkModelId": 210,
+        "slug": "claude-fable-5-2-default",
+        "externalUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "knowledgeCutoff": "2026-06-01T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-fable-5-2@default",
+        "displayName": "Claude Fable 5.2",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Fable 5.2",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-fable-5-2",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-11-09T05:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 40540,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 208,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-11-11T20:06:49.990Z"
+      },
+      "medal": "SILVER",
+      "rank": 2
+    },
+    {
+      "modelVersion": {
+        "id": 187,
+        "benchmarkModelId": 189,
+        "slug": "gemini-4-argon",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+        "knowledgeCutoff": "2026-03-01T00:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-4-argon",
+        "displayName": "Gemini 4 Argon",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 4 Argon",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-4-argon",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 39019,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 187,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-19T17:00:55.006666700Z"
+      },
+      "medal": "BRONZE",
+      "rank": 3
+    },
+    {
+      "modelVersion": {
+        "id": 170,
+        "benchmarkModelId": 172,
+        "slug": "gpt-6-astra",
+        "externalUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6-astra",
+        "displayName": "GPT-6 Astra",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6 Astra",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6-astra",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-04T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 34439,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 170,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-17T23:36:49.796666700Z"
+      },
+      "rank": 4
+    },
+    {
+      "modelVersion": {
+        "id": 186,
+        "benchmarkModelId": 188,
+        "slug": "gpt-6.1-sol",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-1-sol/",
+        "knowledgeCutoff": "2026-04-30T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6.1-sol",
+        "displayName": "GPT-6.1 Sol",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6.1 Sol",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6.1-sol",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-29T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37493,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 186,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 5
+    },
+    {
+      "modelVersion": {
+        "id": 161,
+        "benchmarkModelId": 163,
+        "slug": "claude-opus-5-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-opus-5",
+        "knowledgeCutoff": "2026-05-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-5@default",
+        "displayName": "Claude Opus 5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-24T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 31611,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 161,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-27T19:47:04.686666700Z"
+      },
+      "rank": 6
+    },
+    {
+      "modelVersion": {
+        "id": 168,
+        "benchmarkModelId": 170,
+        "slug": "gemini-3.8-flash",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3.8-flash",
+        "displayName": "Gemini 3.8 Flash",
+        "description": "",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.8 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3.8-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-02T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33583,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 168,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 7
+    },
+    {
+      "modelVersion": {
+        "id": 169,
+        "benchmarkModelId": 171,
+        "slug": "claude-fable-5-1-default",
+        "externalUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-fable-5-1@default",
+        "displayName": "Claude Fable 5.1",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Fable 5.1",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-fable-5-1",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-01T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33582,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 169,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 8
+    },
+    {
+      "modelVersion": {
+        "id": 142,
+        "benchmarkModelId": 144,
+        "slug": "gpt-5.5-2026-04-23",
+        "externalUrl": "https://openai.com/index/introducing-gpt-5-5/",
+        "knowledgeCutoff": "2025-12-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.5-2026-04-23",
+        "displayName": "GPT-5.5",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-04-23T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25800,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 142,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 9
+    },
+    {
+      "modelVersion": {
+        "id": 179,
+        "benchmarkModelId": 181,
+        "slug": "claude-opus-5-5-default",
+        "externalUrl": "https://www.anthropic.com/claude-opus-5-5",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-5-5@default",
+        "displayName": "Claude Opus 5.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-5-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-22T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37494,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 179,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 10
+    },
+    {
+      "modelVersion": {
+        "id": 100,
+        "benchmarkModelId": 102,
+        "slug": "gemini-3.1-pro-preview",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+        "knowledgeCutoff": "2025-01-31T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3.1-pro-preview",
+        "displayName": "Gemini 3.1 Pro Preview",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.1 Pro Preview",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3.1-pro-preview",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-02-19T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8502,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 100,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 11
+    },
+    {
+      "modelVersion": {
+        "id": 204,
+        "benchmarkModelId": 207,
+        "slug": "gpt-6.1-terra",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-1-terra/",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6.1-terra",
+        "displayName": "GPT-6.1 Terra",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6.1 Terra",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6.1-terra",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 40475,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 204,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-11-09T19:58:58.543333300Z"
+      },
+      "rank": 12
+    },
+    {
+      "modelVersion": {
+        "id": 164,
+        "benchmarkModelId": 166,
+        "slug": "gemini-3.7-flash",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "google/gemini-3.7-flash",
+        "displayName": "Gemini 3.7 Flash",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.7 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-13T00:00:00Z",
+        "benchmarkModelSlug": "gemini-3.7-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-08-13T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33585,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 164,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 13
+    },
+    {
+      "modelVersion": {
+        "id": 154,
+        "benchmarkModelId": 156,
+        "slug": "gpt-5.6-sol",
+        "externalUrl": "https://openai.com/index/gpt-5-6/",
+        "knowledgeCutoff": "2026-02-16T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.6-sol",
+        "displayName": "GPT-5.6 Sol",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.6 Sol",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.6-sol",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30438,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 154,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 14
+    },
+    {
+      "modelVersion": {
+        "id": 133,
+        "benchmarkModelId": 135,
+        "slug": "gpt-5.4-2026-03-05",
+        "externalUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.4-2026-03-05",
+        "displayName": "GPT-5.4",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.4",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.4",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-03-05T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8497,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 133,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 15
+    },
+    {
+      "modelVersion": {
+        "id": 180,
+        "benchmarkModelId": 182,
+        "slug": "gpt-6-sol",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+        "knowledgeCutoff": "2026-04-20T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6-sol",
+        "displayName": "GPT-6 Sol",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6 Sol",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6-sol",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-22T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37496,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 180,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 16
+    },
+    {
+      "modelVersion": {
+        "id": 178,
+        "benchmarkModelId": 180,
+        "slug": "grok-4.7",
+        "externalUrl": "https://x.ai/news/grok-4-7",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.7",
+        "displayName": "Grok 4.7",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.7",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "grok-4.7",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-21T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37495,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 178,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 17
+    },
+    {
+      "modelVersion": {
+        "id": 147,
+        "benchmarkModelId": 149,
+        "slug": "claude-opus-4-8-default",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-4-8@default",
+        "displayName": "Claude Opus 4.8",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 4.8",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-4-8",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-05-28T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 27506,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 147,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-06-03T20:14:49.260Z"
+      },
+      "rank": 18
+    },
+    {
+      "modelVersion": {
+        "id": 159,
+        "benchmarkModelId": 161,
+        "slug": "gemini-3.6-flash",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3.6-flash",
+        "displayName": "Gemini 3.6 Flash",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.6 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3.6-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-21T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30836,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 159,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-21T15:15:02.186666700Z"
+      },
+      "rank": 19
+    },
+    {
+      "modelVersion": {
+        "id": 165,
+        "benchmarkModelId": 167,
+        "slug": "grok-4.6",
+        "externalUrl": "https://x.ai/news/grok-4-6",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.6",
+        "displayName": "Grok 4.6",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.6",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "grok-4.6",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-08-12T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33584,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 165,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 20
+    },
+    {
+      "modelVersion": {
+        "id": 146,
+        "benchmarkModelId": 148,
+        "slug": "gemini-3.5-flash",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+        "knowledgeCutoff": "2025-01-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "google/gemini-3.5-flash",
+        "displayName": "Gemini 3.5 Flash",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.5 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-13T00:00:00Z",
+        "benchmarkModelSlug": "gemini-3.5-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-05-19T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 26191,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 146,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-20T13:41:34.403333300Z"
+      },
+      "rank": 21
+    },
+    {
+      "modelVersion": {
+        "id": 185,
+        "benchmarkModelId": 187,
+        "slug": "claude-sonnet-5-5-default",
+        "externalUrl": "https://www.anthropic.com/claude-sonnet-5-5",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-sonnet-5-5@default",
+        "displayName": "Claude Sonnet 5.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-sonnet-5-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-28T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37497,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 185,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 22
+    },
+    {
+      "modelVersion": {
+        "id": 94,
+        "benchmarkModelId": 90,
+        "slug": "gpt-5.2-2025-12-11",
+        "externalUrl": "https://openai.com/index/introducing-gpt-5-2/",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.2-2025-12-11",
+        "displayName": "GPT-5.2",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.2",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.2",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-12-11T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 15791,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 94,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-04-07T20:28:13.473333300Z"
+      },
+      "rank": 23
+    },
+    {
+      "modelVersion": {
+        "id": 87,
+        "benchmarkModelId": 83,
+        "slug": "gemini-3-flash-preview",
+        "externalUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3-flash-preview",
+        "displayName": "Gemini 3 Flash Preview",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3 Flash Preview",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3-flash-preview",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-12-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8499,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 87,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 24
+    },
+    {
+      "modelVersion": {
+        "id": 32,
+        "benchmarkModelId": 32,
+        "slug": "o3-2025-04-16",
+        "externalUrl": "https://platform.openai.com/docs/models/o3",
+        "knowledgeCutoff": "2024-05-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "openai/o3-2025-04-16",
+        "displayName": "o3",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "o3",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-09T06:59:59Z",
+        "benchmarkModelSlug": "o3",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-04-16T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 15792,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 32,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-04-07T20:28:13.473333300Z"
+      },
+      "rank": 25
+    },
+    {
+      "modelVersion": {
+        "id": 98,
+        "benchmarkModelId": 100,
+        "slug": "claude-opus-4-6-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-opus-4-6",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-4-6@default",
+        "displayName": "Claude Opus 4.6",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 4.6",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-4-6",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-02-05T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8503,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 98,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 26
+    },
+    {
+      "modelVersion": {
+        "id": 156,
+        "benchmarkModelId": 158,
+        "slug": "grok-4.5-0708",
+        "externalUrl": "https://x.ai/news/grok-4-5",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.5-0708",
+        "displayName": "Grok 4.5",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "grok-4.5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-08T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30439,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 156,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 27
+    },
+    {
+      "modelVersion": {
+        "id": 152,
+        "benchmarkModelId": 154,
+        "slug": "claude-sonnet-5-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-sonnet-5",
+        "knowledgeCutoff": "2026-01-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-sonnet-5@default",
+        "displayName": "Claude Sonnet 5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-sonnet-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-06-30T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30138,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 152,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-06T20:49:20.616666700Z"
+      },
+      "rank": 28
+    },
+    {
+      "modelVersion": {
+        "id": 188,
+        "benchmarkModelId": 190,
+        "slug": "claude-haiku-5-5",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-haiku-5-5",
+        "displayName": "Claude Haiku 5.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Haiku 5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "benchmarkModelSlug": "claude-haiku-5-5",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 38721,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 188,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-15T18:20:30.920Z"
+      },
+      "rank": 29
+    },
+    {
+      "modelVersion": {
+        "id": 140,
+        "benchmarkModelId": 142,
+        "slug": "claude-opus-4-7-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-opus-4-7",
+        "knowledgeCutoff": "2026-01-01T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-4-7@default",
+        "displayName": "Claude Opus 4.7",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 4.7",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-4-7",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-04-16T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25803,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 140,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 30
+    },
+    {
+      "modelVersion": {
+        "id": 99,
+        "benchmarkModelId": 101,
+        "slug": "claude-sonnet-4-6-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-sonnet-4-6",
+        "knowledgeCutoff": "2025-08-30T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-sonnet-4-6@default",
+        "displayName": "Claude Sonnet 4.6",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 4.6",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-sonnet-4-6",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-02-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8504,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 99,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 31
+    },
+    {
+      "modelVersion": {
+        "id": 155,
+        "benchmarkModelId": 157,
+        "slug": "gpt-5.6-terra",
+        "externalUrl": "https://openai.com/index/gpt-5-6/",
+        "knowledgeCutoff": "2026-02-16T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.6-terra",
+        "displayName": "GPT-5.6 Terra",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.6 Terra",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.6-terra",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30440,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 155,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 32
+    },
+    {
+      "modelVersion": {
+        "id": 141,
+        "benchmarkModelId": 143,
+        "slug": "grok-4.20-0309-reasoning",
+        "externalUrl": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "xai/grok-4.20-0309-reasoning",
+        "displayName": "Grok 4.20 Reasoning",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.20 Reasoning",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-13T00:00:00Z",
+        "benchmarkModelSlug": "grok-4.20-reasoning",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-03-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25801,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 141,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 33
+    },
+    {
+      "modelVersion": {
+        "id": 57,
+        "benchmarkModelId": 55,
+        "slug": "grok-4-0709",
+        "externalUrl": "https://x.ai/news/grok-4",
+        "knowledgeCutoff": "2024-11-01T06:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "xai/grok-4-0709",
+        "displayName": "Grok 4",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-05-15T04:00:00Z",
+        "benchmarkModelSlug": "grok-4",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 8498,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 57,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 34
+    },
+    {
+      "modelVersion": {
+        "id": 75,
+        "benchmarkModelId": 71,
+        "slug": "claude-sonnet-4-5-20250929",
+        "externalUrl": "https://www.anthropic.com/news/claude-sonnet-4-5",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "anthropic/claude-sonnet-4-5@20250929",
+        "displayName": "Claude Sonnet 4.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 4.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-09T06:59:59Z",
+        "benchmarkModelSlug": "claude-sonnet-4-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-09-29T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 15794,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 75,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-04-07T20:28:13.473333300Z"
+      },
+      "rank": 35
+    },
+    {
+      "modelVersion": {
+        "id": 181,
+        "benchmarkModelId": 183,
+        "slug": "gpt-6-luna",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+        "knowledgeCutoff": "2026-05-18T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6-luna",
+        "displayName": "GPT-6 Luna",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6 Luna",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6-luna",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-22T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37498,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 181,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 36
+    },
+    {
+      "modelVersion": {
+        "id": 153,
+        "benchmarkModelId": 155,
+        "slug": "gpt-5.6-luna",
+        "externalUrl": "https://openai.com/index/gpt-5-6/",
+        "knowledgeCutoff": "2026-02-16T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.6-luna",
+        "displayName": "GPT-5.6 Luna",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.6 Luna",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.6-luna",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30441,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 153,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 37
+    },
+    {
+      "modelVersion": {
+        "id": 78,
+        "benchmarkModelId": 74,
+        "slug": "gpt-5-mini-2025-08-07",
+        "externalUrl": "https://platform.openai.com/docs/models/gpt-5-mini",
+        "knowledgeCutoff": "2024-05-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "openai/gpt-5-mini-2025-08-07",
+        "displayName": "GPT-5 mini",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5 mini",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-09T06:59:59Z",
+        "benchmarkModelSlug": "gpt-5-mini",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-08-07T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8501,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 78,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 38
+    },
+    {
+      "modelVersion": {
+        "id": 143,
+        "benchmarkModelId": 145,
+        "slug": "grok-4.3",
+        "externalUrl": "https://docs.x.ai/developers/models/grok-4.3",
+        "knowledgeCutoff": "2025-12-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.3",
+        "displayName": "Grok 4.3",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.3",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "benchmarkModelSlug": "grok-4.3",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-04-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25802,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 143,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 39
+    },
+    {
+      "modelVersion": {
+        "id": 136,
+        "benchmarkModelId": 138,
+        "slug": "gpt-5.4-mini-2026-03-17",
+        "externalUrl": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.4-mini-2026-03-17",
+        "displayName": "GPT-5.4 mini",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.4 mini",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.4-mini",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-03-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 9530,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 136,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-20T18:54:20.160Z"
+      },
+      "rank": 40
+    },
+    {
+      "modelVersion": {
+        "id": 84,
+        "benchmarkModelId": 80,
+        "slug": "grok-4.1-fast-reasoning",
+        "externalUrl": "https://x.ai/news/grok-4-1-fast",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "xai/grok-4-1-fast-reasoning",
+        "displayName": "Grok 4.1 Fast Reasoning",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.1 Fast Reasoning",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-05-15T04:00:00Z",
+        "benchmarkModelSlug": "grok-4.1-fast-reasoning",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 8500,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 84,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 41
+    },
+    {
+      "modelVersion": {
+        "id": 95,
+        "benchmarkModelId": 91,
+        "slug": "deepseek-v3.2",
+        "externalUrl": "https://api-docs.deepseek.com/news/news251201",
+        "knowledgeCutoff": "2025-07-01T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "deepseek-ai/deepseek-v3.2",
+        "displayName": "DeepSeek V3.2",
+        "organization": {
+          "name": "DeepSeek",
+          "id": 4582,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/4582/thumbnail.png",
+          "slug": "deepseek-ai"
+        },
+        "name": "DeepSeek V3.2",
+        "license": {
+          "id": 48,
+          "name": "DeepSeek License Agreement",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-MODEL",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-07-14T07:00:00Z",
+        "benchmarkModelSlug": "deepseek-v3.2",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 9529,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 95,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-20T18:54:20.143333300Z"
+      },
+      "rank": 42
+    }
+  ],
+  "entries": [
+    {
+      "modelVersionId": 95,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657968,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 95
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 95,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657967,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 95
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 438
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 95,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657966,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 95
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "unevenConfidenceInterval": {
+                  "plus": 27.388502206505652,
+                  "minus": 31.430315793882045
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 84,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657965,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 84
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 84,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657964,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 84
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 876
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 84,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657963,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 84
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 139.4016228297454,
+                "unevenConfidenceInterval": {
+                  "plus": 20.68063253140923,
+                  "minus": 19.953094003963315
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 136,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657962,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 136
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 136,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657961,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 136
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7878
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 136,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657960,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 136
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 143.43999134308854,
+                "unevenConfidenceInterval": {
+                  "plus": 6.6147889975173655,
+                  "minus": 7.066237985759557
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 143,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657959,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 143
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 143,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657958,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 143
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7245
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 143,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657957,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 143
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 152.5924614782399,
+                "unevenConfidenceInterval": {
+                  "plus": 7.7618857954958,
+                  "minus": 8.014489650891818
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 78,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657956,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 78
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 78,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657955,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 78
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7751
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 78,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657954,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 78
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 158.78459022435356,
+                "unevenConfidenceInterval": {
+                  "plus": 7.097584426850091,
+                  "minus": 6.787874829005716
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 153,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657953,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 153
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 153,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657952,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 153
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9484
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 153,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657951,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 153
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 167.91485887695512,
+                "unevenConfidenceInterval": {
+                  "plus": 6.417276701873618,
+                  "minus": 7.090232807106531
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 181,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657950,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 181
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 181,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657949,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 181
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8370
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 181,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657948,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 181
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 171.24238474368462,
+                "unevenConfidenceInterval": {
+                  "plus": 6.441655842721104,
+                  "minus": 6.934679284530034
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 75,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657947,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 75
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 75,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657946,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 75
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7568
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 75,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657945,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 75
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 177.07794401631122,
+                "unevenConfidenceInterval": {
+                  "plus": 6.475928094654762,
+                  "minus": 7.221182812798759
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 57,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657944,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 57
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 57,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657943,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 57
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 694
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 57,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657942,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 57
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 186.8300743412559,
+                "unevenConfidenceInterval": {
+                  "plus": 23.941468743174653,
+                  "minus": 25.476394362090502
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 141,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657941,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 141
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 141,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657940,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 141
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8506
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 141,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657939,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 141
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 194.480327898915,
+                "unevenConfidenceInterval": {
+                  "plus": 6.211024831999595,
+                  "minus": 6.437306136145679
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 155,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657938,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 155
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 155,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657937,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 155
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9101
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 155,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657936,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 155
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 198.089955621061,
+                "unevenConfidenceInterval": {
+                  "plus": 6.194568871883291,
+                  "minus": 6.76585983399724
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 99,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657935,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 99
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 99,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657934,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 99
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7998
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 99,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657933,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 99
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 202.7269531834179,
+                "unevenConfidenceInterval": {
+                  "plus": 6.5870199064932535,
+                  "minus": 7.077112978524639
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 140,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657932,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 140
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 140,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657931,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 140
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9021
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 140,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657930,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 140
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 220.47590779937877,
+                "unevenConfidenceInterval": {
+                  "plus": 6.761693829617798,
+                  "minus": 6.184378394202383
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 188,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657929,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 188
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 188,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657928,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 188
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9480
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 188,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657927,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 188
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 257.31534606053947,
+                "unevenConfidenceInterval": {
+                  "plus": 6.820777437988227,
+                  "minus": 6.495139048741066
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 152,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657926,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 152
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 152,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657925,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 152
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9863
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 152,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657924,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 152
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 259.685653239673,
+                "unevenConfidenceInterval": {
+                  "plus": 6.119729016791553,
+                  "minus": 6.23388650621871
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 156,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657923,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 156
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 156,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657922,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 156
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 12234
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 156,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657921,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 156
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 262.8153229309063,
+                "unevenConfidenceInterval": {
+                  "plus": 4.725816051490085,
+                  "minus": 5.749447644494182
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 98,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657920,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 98
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 98,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657919,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 98
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 10128
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 98,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657918,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 98
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 264.0965141807136,
+                "unevenConfidenceInterval": {
+                  "plus": 5.382057253489222,
+                  "minus": 6.098051367041705
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 32,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657917,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 32
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 32,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657916,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 32
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 10424
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 32,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657915,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 32
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 271.5305997506342,
+                "unevenConfidenceInterval": {
+                  "plus": 6.110219814332254,
+                  "minus": 6.309314891367251
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 87,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657914,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 87
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 87,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657913,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 87
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 10755
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 87,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657912,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 87
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 283.4888075061458,
+                "unevenConfidenceInterval": {
+                  "plus": 6.051371856781543,
+                  "minus": 5.73556947951846
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 94,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657911,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 94
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 94,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657910,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 94
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 11448
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 94,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657909,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 94
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 287.517662563542,
+                "unevenConfidenceInterval": {
+                  "plus": 5.639888948946577,
+                  "minus": 5.686517503382447
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 185,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657908,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 185
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 185,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657907,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 185
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8716
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 185,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657906,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 185
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 322.32865407198415,
+                "unevenConfidenceInterval": {
+                  "plus": 5.35296592629436,
+                  "minus": 6.083375290370725
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 146,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657905,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 146
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 146,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657904,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 146
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8087
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 146,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657903,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 146
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 323.40759595603254,
+                "unevenConfidenceInterval": {
+                  "plus": 6.484454163023429,
+                  "minus": 7.431869053939522
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 165,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657902,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 165
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 165,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657901,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 165
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 11420
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 165,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657900,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 165
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 323.6848021218026,
+                "unevenConfidenceInterval": {
+                  "plus": 5.505030538164874,
+                  "minus": 5.808359071593145
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 159,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657899,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 159
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 159,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657898,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 159
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9797
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 159,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657897,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 159
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 327.4277861506687,
+                "unevenConfidenceInterval": {
+                  "plus": 6.051090105232561,
+                  "minus": 6.16412373785289
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 147,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657896,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 147
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 147,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657895,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 147
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 10531
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 147,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657894,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 147
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 328.19027957860976,
+                "unevenConfidenceInterval": {
+                  "plus": 6.185980348810176,
+                  "minus": 6.195583061537491
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 178,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657893,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 178
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 178,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657892,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 178
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 11327
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 178,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657891,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 178
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 335.512087269816,
+                "unevenConfidenceInterval": {
+                  "plus": 5.158464664720668,
+                  "minus": 6.203586861388658
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 180,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657890,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 180
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 180,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657889,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 180
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9755
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 180,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657888,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 180
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 335.92367685839565,
+                "unevenConfidenceInterval": {
+                  "plus": 6.2201816888824055,
+                  "minus": 6.167067304323211
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 133,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657887,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 133
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 133,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657886,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 133
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 12408
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 133,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657885,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 133
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 352.6712863722338,
+                "unevenConfidenceInterval": {
+                  "plus": 5.14184379500125,
+                  "minus": 4.588537778705927
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 154,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657884,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 154
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 154,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657883,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 154
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 11110
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 154,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657882,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 154
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 355.5846469128263,
+                "unevenConfidenceInterval": {
+                  "plus": 4.935321091953369,
+                  "minus": 5.346060430065393
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 164,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657881,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 164
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 164,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657880,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 164
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8314
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 164,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657879,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 164
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 370.6989255702407,
+                "unevenConfidenceInterval": {
+                  "plus": 6.347697886265394,
+                  "minus": 6.695991707107964
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 204,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657878,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 204
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 204,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657877,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 204
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9605
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 204,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657876,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 204
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 371.9549649497329,
+                "unevenConfidenceInterval": {
+                  "plus": 5.7584244683780526,
+                  "minus": 6.354899762730497
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 100,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657875,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 100
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 100,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657874,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 100
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 11914
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 100,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657873,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 100
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 383.51192881116526,
+                "unevenConfidenceInterval": {
+                  "plus": 5.769310293432909,
+                  "minus": 5.393116323778713
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 179,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657872,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 179
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 179,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657871,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 179
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8371
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 179,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657870,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 179
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 392.47643021505235,
+                "unevenConfidenceInterval": {
+                  "plus": 5.847292785626223,
+                  "minus": 6.685327476425414
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 142,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657869,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 142
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 142,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657868,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 142
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 10109
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 142,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657867,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 142
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 408.5644989666447,
+                "unevenConfidenceInterval": {
+                  "plus": 5.478730177862474,
+                  "minus": 5.62121175219113
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 169,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657866,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 169
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 14
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 169,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657865,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 169
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9104
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 169,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657864,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 169
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 416.8966640139125,
+                "unevenConfidenceInterval": {
+                  "plus": 6.317553643783867,
+                  "minus": 6.480842193710544
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 168,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657863,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 168
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 168,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657862,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 168
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9084
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 168,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657861,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 168
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 431.66016438815393,
+                "unevenConfidenceInterval": {
+                  "plus": 6.150992937132401,
+                  "minus": 6.176035403206811
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 161,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657860,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 161
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 14
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 161,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657859,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 161
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 9342
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 161,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657858,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 161
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 436.8657020486937,
+                "unevenConfidenceInterval": {
+                  "plus": 5.379913144050249,
+                  "minus": 5.950405069250337
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 186,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657857,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 186
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 186,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657856,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 186
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8787
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 186,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657855,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 186
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 443.99322411713797,
+                "unevenConfidenceInterval": {
+                  "plus": 6.542212347017198,
+                  "minus": 6.500242817740968
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 170,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657854,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 170
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 170,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657853,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 170
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7737
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 170,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657852,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 170
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 497.45659442666727,
+                "unevenConfidenceInterval": {
+                  "plus": 6.925565061957627,
+                  "minus": 6.536738104071333
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 187,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657851,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 187
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 187,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657850,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 187
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 8318
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 187,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657849,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 187
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 535.9912690270537,
+                "unevenConfidenceInterval": {
+                  "plus": 6.136017459070672,
+                  "minus": 6.013146579835279
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 208,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657848,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 208
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 208,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657847,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 208
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 7496
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 208,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657846,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 208
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 546.3434674499412,
+                "unevenConfidenceInterval": {
+                  "plus": 5.844754817995749,
+                  "minus": 6.410070590151122
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 205,
+      "taskVersionId": 5920,
+      "runs": [
+        {
+          "id": 6657845,
+          "taskVersion": {
+            "id": 5920
+          },
+          "modelVersion": {
+            "id": 205
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 15
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 205,
+      "taskVersionId": 5919,
+      "runs": [
+        {
+          "id": 6657844,
+          "taskVersion": {
+            "id": 5919
+          },
+          "modelVersion": {
+            "id": 205
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 6372
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelVersionId": 205,
+      "taskVersionId": 115,
+      "runs": [
+        {
+          "id": 6657843,
+          "taskVersion": {
+            "id": 115
+          },
+          "modelVersion": {
+            "id": 205
+          },
+          "endTime": "2026-11-12T17:14:24.880888900Z",
+          "results": [
+            {
+              "numericResult": {
+                "value": 638.1723925002042,
+                "unevenConfidenceInterval": {
+                  "plus": 7.242033875656944,
+                  "minus": 7.0233026499682865
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "candidateHeaders": [
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 205,
+        "benchmarkModelId": 208,
+        "slug": "gemini-4-carbon",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-4-carbon-eap",
+        "displayName": "Gemini 4 Carbon",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 4 Carbon",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "benchmarkModelSlug": "gemini-4-carbon",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 40474,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 205,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-11-09T19:58:58.543333300Z"
+      },
+      "medal": "GOLD",
+      "rank": 1
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 208,
+        "benchmarkModelId": 210,
+        "slug": "claude-fable-5-2-default",
+        "externalUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "knowledgeCutoff": "2026-06-01T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-fable-5-2@default",
+        "displayName": "Claude Fable 5.2",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Fable 5.2",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-fable-5-2",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-11-09T05:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 40540,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 208,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-11-11T20:06:49.990Z"
+      },
+      "medal": "SILVER",
+      "rank": 2
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 187,
+        "benchmarkModelId": 189,
+        "slug": "gemini-4-argon",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+        "knowledgeCutoff": "2026-03-01T00:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-4-argon",
+        "displayName": "Gemini 4 Argon",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 4 Argon",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-4-argon",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 39019,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 187,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-19T17:00:55.006666700Z"
+      },
+      "medal": "BRONZE",
+      "rank": 3
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 170,
+        "benchmarkModelId": 172,
+        "slug": "gpt-6-astra",
+        "externalUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6-astra",
+        "displayName": "GPT-6 Astra",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6 Astra",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6-astra",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-04T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 34439,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 170,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-17T23:36:49.796666700Z"
+      },
+      "rank": 4
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 186,
+        "benchmarkModelId": 188,
+        "slug": "gpt-6.1-sol",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-1-sol/",
+        "knowledgeCutoff": "2026-04-30T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6.1-sol",
+        "displayName": "GPT-6.1 Sol",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6.1 Sol",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6.1-sol",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-29T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37493,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 186,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 5
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 161,
+        "benchmarkModelId": 163,
+        "slug": "claude-opus-5-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-opus-5",
+        "knowledgeCutoff": "2026-05-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-5@default",
+        "displayName": "Claude Opus 5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-24T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 31611,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 161,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-27T19:47:04.686666700Z"
+      },
+      "rank": 6
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 168,
+        "benchmarkModelId": 170,
+        "slug": "gemini-3.8-flash",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3.8-flash",
+        "displayName": "Gemini 3.8 Flash",
+        "description": "",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.8 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3.8-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-02T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33583,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 168,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 7
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 169,
+        "benchmarkModelId": 171,
+        "slug": "claude-fable-5-1-default",
+        "externalUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-fable-5-1@default",
+        "displayName": "Claude Fable 5.1",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Fable 5.1",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-fable-5-1",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-01T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33582,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 169,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 8
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 142,
+        "benchmarkModelId": 144,
+        "slug": "gpt-5.5-2026-04-23",
+        "externalUrl": "https://openai.com/index/introducing-gpt-5-5/",
+        "knowledgeCutoff": "2025-12-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.5-2026-04-23",
+        "displayName": "GPT-5.5",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-04-23T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25800,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 142,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 9
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 179,
+        "benchmarkModelId": 181,
+        "slug": "claude-opus-5-5-default",
+        "externalUrl": "https://www.anthropic.com/claude-opus-5-5",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-5-5@default",
+        "displayName": "Claude Opus 5.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-5-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-22T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37494,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 179,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 10
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 100,
+        "benchmarkModelId": 102,
+        "slug": "gemini-3.1-pro-preview",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+        "knowledgeCutoff": "2025-01-31T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3.1-pro-preview",
+        "displayName": "Gemini 3.1 Pro Preview",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.1 Pro Preview",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3.1-pro-preview",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-02-19T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8502,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 100,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 11
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 204,
+        "benchmarkModelId": 207,
+        "slug": "gpt-6.1-terra",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-1-terra/",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6.1-terra",
+        "displayName": "GPT-6.1 Terra",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6.1 Terra",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6.1-terra",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 40475,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 204,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-11-09T19:58:58.543333300Z"
+      },
+      "rank": 12
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 164,
+        "benchmarkModelId": 166,
+        "slug": "gemini-3.7-flash",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "google/gemini-3.7-flash",
+        "displayName": "Gemini 3.7 Flash",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.7 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-13T00:00:00Z",
+        "benchmarkModelSlug": "gemini-3.7-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-08-13T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33585,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 164,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 13
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 154,
+        "benchmarkModelId": 156,
+        "slug": "gpt-5.6-sol",
+        "externalUrl": "https://openai.com/index/gpt-5-6/",
+        "knowledgeCutoff": "2026-02-16T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.6-sol",
+        "displayName": "GPT-5.6 Sol",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.6 Sol",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.6-sol",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30438,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 154,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 14
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 133,
+        "benchmarkModelId": 135,
+        "slug": "gpt-5.4-2026-03-05",
+        "externalUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.4-2026-03-05",
+        "displayName": "GPT-5.4",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.4",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.4",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-03-05T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8497,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 133,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 15
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 180,
+        "benchmarkModelId": 182,
+        "slug": "gpt-6-sol",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+        "knowledgeCutoff": "2026-04-20T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6-sol",
+        "displayName": "GPT-6 Sol",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6 Sol",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6-sol",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-22T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37496,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 180,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 16
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 178,
+        "benchmarkModelId": 180,
+        "slug": "grok-4.7",
+        "externalUrl": "https://x.ai/news/grok-4-7",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.7",
+        "displayName": "Grok 4.7",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.7",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "grok-4.7",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-21T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37495,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 178,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 17
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 147,
+        "benchmarkModelId": 149,
+        "slug": "claude-opus-4-8-default",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-4-8@default",
+        "displayName": "Claude Opus 4.8",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 4.8",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-4-8",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-05-28T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 27506,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 147,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-06-03T20:14:49.260Z"
+      },
+      "rank": 18
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 159,
+        "benchmarkModelId": 161,
+        "slug": "gemini-3.6-flash",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3.6-flash",
+        "displayName": "Gemini 3.6 Flash",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.6 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3.6-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-21T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30836,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 159,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-21T15:15:02.186666700Z"
+      },
+      "rank": 19
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 165,
+        "benchmarkModelId": 167,
+        "slug": "grok-4.6",
+        "externalUrl": "https://x.ai/news/grok-4-6",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.6",
+        "displayName": "Grok 4.6",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.6",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "grok-4.6",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-08-12T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 33584,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 165,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-09-08T21:13:36.490Z"
+      },
+      "rank": 20
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 146,
+        "benchmarkModelId": 148,
+        "slug": "gemini-3.5-flash",
+        "externalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+        "knowledgeCutoff": "2025-01-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "google/gemini-3.5-flash",
+        "displayName": "Gemini 3.5 Flash",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3.5 Flash",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-13T00:00:00Z",
+        "benchmarkModelSlug": "gemini-3.5-flash",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-05-19T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 26191,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 146,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-20T13:41:34.403333300Z"
+      },
+      "rank": 21
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 185,
+        "benchmarkModelId": 187,
+        "slug": "claude-sonnet-5-5-default",
+        "externalUrl": "https://www.anthropic.com/claude-sonnet-5-5",
+        "knowledgeCutoff": "2026-06-01T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-sonnet-5-5@default",
+        "displayName": "Claude Sonnet 5.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-sonnet-5-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-28T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37497,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 185,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 22
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 94,
+        "benchmarkModelId": 90,
+        "slug": "gpt-5.2-2025-12-11",
+        "externalUrl": "https://openai.com/index/introducing-gpt-5-2/",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.2-2025-12-11",
+        "displayName": "GPT-5.2",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.2",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.2",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-12-11T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 15791,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 94,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-04-07T20:28:13.473333300Z"
+      },
+      "rank": 23
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 87,
+        "benchmarkModelId": 83,
+        "slug": "gemini-3-flash-preview",
+        "externalUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash/",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "google/gemini-3-flash-preview",
+        "displayName": "Gemini 3 Flash Preview",
+        "organization": {
+          "name": "Google",
+          "id": 855,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/855/thumbnail.png",
+          "slug": "google"
+        },
+        "name": "Gemini 3 Flash Preview",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE",
+          "MODALITY_VIDEO",
+          "MODALITY_AUDIO"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gemini-3-flash-preview",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-12-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8499,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 87,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 24
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 32,
+        "benchmarkModelId": 32,
+        "slug": "o3-2025-04-16",
+        "externalUrl": "https://platform.openai.com/docs/models/o3",
+        "knowledgeCutoff": "2024-05-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "openai/o3-2025-04-16",
+        "displayName": "o3",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "o3",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-09T06:59:59Z",
+        "benchmarkModelSlug": "o3",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-04-16T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 15792,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 32,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-04-07T20:28:13.473333300Z"
+      },
+      "rank": 25
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 98,
+        "benchmarkModelId": 100,
+        "slug": "claude-opus-4-6-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-opus-4-6",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-4-6@default",
+        "displayName": "Claude Opus 4.6",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 4.6",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-4-6",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-02-05T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8503,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 98,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 26
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 156,
+        "benchmarkModelId": 158,
+        "slug": "grok-4.5-0708",
+        "externalUrl": "https://x.ai/news/grok-4-5",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.5-0708",
+        "displayName": "Grok 4.5",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "grok-4.5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-08T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30439,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 156,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 27
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 152,
+        "benchmarkModelId": 154,
+        "slug": "claude-sonnet-5-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-sonnet-5",
+        "knowledgeCutoff": "2026-01-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-sonnet-5@default",
+        "displayName": "Claude Sonnet 5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-sonnet-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-06-30T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30138,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 152,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-06T20:49:20.616666700Z"
+      },
+      "rank": 28
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 188,
+        "benchmarkModelId": 190,
+        "slug": "claude-haiku-5-5",
+        "externalUrl": "",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-haiku-5-5",
+        "displayName": "Claude Haiku 5.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Haiku 5.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "benchmarkModelSlug": "claude-haiku-5-5",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 38721,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 188,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-15T18:20:30.920Z"
+      },
+      "rank": 29
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 140,
+        "benchmarkModelId": 142,
+        "slug": "claude-opus-4-7-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-opus-4-7",
+        "knowledgeCutoff": "2026-01-01T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-opus-4-7@default",
+        "displayName": "Claude Opus 4.7",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Opus 4.7",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-opus-4-7",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-04-16T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25803,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 140,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 30
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 99,
+        "benchmarkModelId": 101,
+        "slug": "claude-sonnet-4-6-default",
+        "externalUrl": "https://www.anthropic.com/news/claude-sonnet-4-6",
+        "knowledgeCutoff": "2025-08-30T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "anthropic/claude-sonnet-4-6@default",
+        "displayName": "Claude Sonnet 4.6",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 4.6",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "claude-sonnet-4-6",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-02-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8504,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 99,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 31
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 155,
+        "benchmarkModelId": 157,
+        "slug": "gpt-5.6-terra",
+        "externalUrl": "https://openai.com/index/gpt-5-6/",
+        "knowledgeCutoff": "2026-02-16T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.6-terra",
+        "displayName": "GPT-5.6 Terra",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.6 Terra",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.6-terra",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30440,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 155,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 32
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 141,
+        "benchmarkModelId": 143,
+        "slug": "grok-4.20-0309-reasoning",
+        "externalUrl": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "xai/grok-4.20-0309-reasoning",
+        "displayName": "Grok 4.20 Reasoning",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.20 Reasoning",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-13T00:00:00Z",
+        "benchmarkModelSlug": "grok-4.20-reasoning",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-03-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25801,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 141,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 33
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 57,
+        "benchmarkModelId": 55,
+        "slug": "grok-4-0709",
+        "externalUrl": "https://x.ai/news/grok-4",
+        "knowledgeCutoff": "2024-11-01T06:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "xai/grok-4-0709",
+        "displayName": "Grok 4",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-05-15T04:00:00Z",
+        "benchmarkModelSlug": "grok-4",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 8498,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 57,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 34
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 75,
+        "benchmarkModelId": 71,
+        "slug": "claude-sonnet-4-5-20250929",
+        "externalUrl": "https://www.anthropic.com/news/claude-sonnet-4-5",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "anthropic/claude-sonnet-4-5@20250929",
+        "displayName": "Claude Sonnet 4.5",
+        "organization": {
+          "name": "Anthropic",
+          "id": 5088,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5088/thumbnail.jpg?t=2025-02-25-19-08-55",
+          "slug": "anthropic"
+        },
+        "name": "Claude Sonnet 4.5",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-09T06:59:59Z",
+        "benchmarkModelSlug": "claude-sonnet-4-5",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-09-29T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 15794,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 75,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-04-07T20:28:13.473333300Z"
+      },
+      "rank": 35
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 181,
+        "benchmarkModelId": 183,
+        "slug": "gpt-6-luna",
+        "externalUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+        "knowledgeCutoff": "2026-05-18T07:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-6-luna",
+        "displayName": "GPT-6 Luna",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-6 Luna",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-6-luna",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-09-22T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 37498,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 181,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-10-08T17:44:20.813333300Z"
+      },
+      "rank": 36
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 153,
+        "benchmarkModelId": 155,
+        "slug": "gpt-5.6-luna",
+        "externalUrl": "https://openai.com/index/gpt-5-6/",
+        "knowledgeCutoff": "2026-02-16T08:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.6-luna",
+        "displayName": "GPT-5.6 Luna",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.6 Luna",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "importanceLevel": "CORE",
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.6-luna",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-07-09T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 30441,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 153,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-07-13T16:57:43.660Z"
+      },
+      "rank": 37
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 78,
+        "benchmarkModelId": 74,
+        "slug": "gpt-5-mini-2025-08-07",
+        "externalUrl": "https://platform.openai.com/docs/models/gpt-5-mini",
+        "knowledgeCutoff": "2024-05-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "openai/gpt-5-mini-2025-08-07",
+        "displayName": "GPT-5 mini",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5 mini",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-10-09T06:59:59Z",
+        "benchmarkModelSlug": "gpt-5-mini",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2025-08-07T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 8501,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 78,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 38
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 143,
+        "benchmarkModelId": 145,
+        "slug": "grok-4.3",
+        "externalUrl": "https://docs.x.ai/developers/models/grok-4.3",
+        "knowledgeCutoff": "2025-12-01T05:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "xai/grok-4.3",
+        "displayName": "Grok 4.3",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.3",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "benchmarkModelSlug": "grok-4.3",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-04-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 25802,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 143,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-05-08T14:37:34.610Z"
+      },
+      "rank": 39
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 136,
+        "benchmarkModelId": 138,
+        "slug": "gpt-5.4-mini-2026-03-17",
+        "externalUrl": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+        "knowledgeCutoff": "2025-08-31T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "allowModelProxy": true,
+        "modelProxySlug": "openai/gpt-5.4-mini-2026-03-17",
+        "displayName": "GPT-5.4 mini",
+        "organization": {
+          "name": "OpenAI",
+          "id": 5089,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/5089/thumbnail.png?t=2025-08-14-19-21-59",
+          "slug": "openai"
+        },
+        "name": "GPT-5.4 mini",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "benchmarkModelSlug": "gpt-5.4-mini",
+        "supportsReasoningEffort": true,
+        "releaseDate": "2026-03-17T00:00:00Z"
+      },
+      "modelVersionMapping": {
+        "id": 9530,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 136,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-20T18:54:20.160Z"
+      },
+      "rank": 40
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 84,
+        "benchmarkModelId": 80,
+        "slug": "grok-4.1-fast-reasoning",
+        "externalUrl": "https://x.ai/news/grok-4-1-fast",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "xai/grok-4-1-fast-reasoning",
+        "displayName": "Grok 4.1 Fast Reasoning",
+        "organization": {
+          "name": "xAI",
+          "id": 3986,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/3986/thumbnail.png?t=2025-02-25-17-16-11",
+          "slug": "xai"
+        },
+        "name": "Grok 4.1 Fast Reasoning",
+        "license": {
+          "id": 50,
+          "name": "Proprietary",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT",
+          "MODALITY_IMAGE"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-05-15T04:00:00Z",
+        "benchmarkModelSlug": "grok-4.1-fast-reasoning",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 8500,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 84,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-16T19:22:46.123333300Z"
+      },
+      "rank": 41
+    },
+    {
+      "candidateClass": "BENCHMARK_CANDIDATE_CLASS_MODEL_VERSION",
+      "modelVersion": {
+        "id": 95,
+        "benchmarkModelId": 91,
+        "slug": "deepseek-v3.2",
+        "externalUrl": "https://api-docs.deepseek.com/news/news251201",
+        "knowledgeCutoff": "2025-07-01T04:00:00Z",
+        "isDefault": true,
+        "published": true,
+        "modelProxySlug": "deepseek-ai/deepseek-v3.2",
+        "displayName": "DeepSeek V3.2",
+        "organization": {
+          "name": "DeepSeek",
+          "id": 4582,
+          "thumbnailImageUrl": "https://storage.googleapis.com/kaggle-organizations/4582/thumbnail.png",
+          "slug": "deepseek-ai"
+        },
+        "name": "DeepSeek V3.2",
+        "license": {
+          "id": 48,
+          "name": "DeepSeek License Agreement",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/LICENSE-MODEL",
+          "agreementRequired": false
+        },
+        "inputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "outputModalities": [
+          "MODALITY_TEXT"
+        ],
+        "deprecationTime": "2026-07-14T07:00:00Z",
+        "benchmarkModelSlug": "deepseek-v3.2",
+        "supportsReasoningEffort": true
+      },
+      "modelVersionMapping": {
+        "id": 9529,
+        "parentBenchmarkVersionId": 31,
+        "childBenchmarkModelVersionId": 95,
+        "type": "BENCHMARK_VERSION_MODEL_MAPPING_TYPE_PRINCIPAL",
+        "createTime": "2026-03-20T18:54:20.143333300Z"
+      },
+      "rank": 42
+    }
+  ]
+}

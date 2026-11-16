@@ -1,22 +1,23 @@
 {
   "duellab.csv.gz": {
-    "path": "data/sources/official-leaderboards/2026-11-10/duellab.csv.gz",
-    "capturedAt": "2026-11-10T01:44:45.004679+00:00",
-    "url": "https://benchmarks.duellab.org/releases/gb2-20261107-a12a38c1543d/leaderboard.csv",
-    "sourceSha256": "de21f04fab1f48b8f64c336d72fc51019f9f2d7b8a6a90870cd710e571706bc2"
+    "path": "data/sources/official-leaderboards/2026-11-16/duellab.csv.gz",
+    "capturedAt": "2026-11-16T02:09:28.876309+00:00",
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/leaderboard.csv",
+    "sourceSha256": "da563fd5a9c9e2a8c05729e0f8c1273aa4bb965077b8efc838914a92af8d2488"
   },
   "duellab-release.json": {
-    "path": "data/sources/official-leaderboards/2026-11-10/duellab-release.json",
-    "capturedAt": "2026-11-10T01:44:44.593832+00:00",
-    "url": "https://benchmarks.duellab.org/releases/gb2-20261107-a12a38c1543d/release-manifest.json",
-    "sourceSha256": "b18c1055945b80c20f34201b7e75db79eab9935c2e3780eb1d726e5147a54817"
+    "path": "data/sources/official-leaderboards/2026-11-16/duellab-release.json",
+    "capturedAt": "2026-11-16T02:09:27.279952+00:00",
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/release-manifest.json",
+    "sourceSha256": "4be0a1191a38b15adcff9d44d926babf91e419adbeeacefd21e820328fea5058"
   },
   "sc2-recap.json": {
-    "path": "data/sources/official-leaderboards/2026-11-10/sc2-recap.json",
-    "capturedAt": "2026-11-10T01:42:25.794708+00:00",
+    "path": "data/sources/official-leaderboards/2026-11-16/sc2-recap.json",
+    "capturedAt": "2026-11-16T02:07:40.241406+00:00",
     "url": "https://aiarenarecap.com/api/ladder.json",
-    "sourceSha256": "e3fca54e63101335ed36c0d7aedff3fe8a01517c628a9788d4d2df7a6a0ece77",
-    "mirrorSyncedAt": "2026-11-10T01:39:12Z"
+    "sourceSha256": "2f56f366a7788276f18eb8f744aac045c42ab3bce3d248e55b059e88b3be0921",
+    "mirrorSyncedAt": "2026-11-16T02:07:00Z",
+    "mirrorSyncedAtPrecision": "minute; rendered source page"
   },
   "kaggle-meta.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
@@ -38,10 +39,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:18:08.369Z",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/kaggle-meta.json",
-    "sourceSha256": "62f4e5c8d0115d0a6472c3598eaba4314a2a4e09e4a9fb90e1415c2888e4a7b7",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:15.991Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/kaggle-meta.json",
+    "sourceSha256": "c8c31760a9ff5e45206bcb30c50318ae61de6d4ad69cc3be28a09b3bcc18ac46"
   },
   "kaggle-unified.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
@@ -52,10 +52,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:18:08.687Z",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/kaggle-unified.json",
-    "sourceSha256": "cd849cc62459cce0b0d0440d215265f804c3310661109c8b342a8edd8c30050c",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:16.293Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/kaggle-unified.json",
+    "sourceSha256": "d112f0fdd404c42795e0bb1fe38184e76b347ea7e38c9d70b308283bd17c4851"
   },
   "chess-text-meta.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
@@ -77,10 +76,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:18:08.963Z",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/chess-text-meta.json",
-    "sourceSha256": "44ee6f2d5f0860b8f3a4bb0b71e5887f4caa6c9129daac1d208391602394d139",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:17.297Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/chess-text-meta.json",
+    "sourceSha256": "c83e92aeb0029997bfd222ea09d841326835efd265391b46ca1bbba720c72b64"
   },
   "chess-text-scores.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
@@ -91,10 +89,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:18:09.252Z",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/chess-text-scores.json",
-    "sourceSha256": "639fe0eca06939bd24c115427dfbd2c426160f31e3c3aa4cc94a1827cb176380",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:17.681Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/chess-text-scores.json",
+    "sourceSha256": "6d2297f50179fe31e8d88ffc33e11642c400a74130351d3ea7ea9e8a33ab4902"
   },
   "go-meta.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
@@ -116,10 +113,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:18:09.531Z",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/go-meta.json",
-    "sourceSha256": "d77e8eb5fc900ebf2148a83038695242a7143c98b2f59993888e8a7fc00fb191",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:18.899Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/go-meta.json",
+    "sourceSha256": "385a9edf70eceed008df49d243d3c549a6b20748f5fed89df726dc3e07437566"
   },
   "go-scores.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetUnifiedBenchmarkLeaderboard",
@@ -130,10 +126,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:18:09.814Z",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/go-scores.json",
-    "sourceSha256": "bff69be4e54930bdb33e16544de597b624fe4b532308065614fb61b1960d84ea",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:19.251Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/go-scores.json",
+    "sourceSha256": "e773ecbcd9334fad357e9fe34ae5b92d1f8cbe84ea78928be5fb70114d9da7ef"
   },
   "poker-heads-up-meta.json": {
     "url": "https://www.kaggle.com/api/i/benchmarks.BenchmarkService/GetBenchmark",
@@ -215,27 +210,24 @@
   },
   "game-arena-download.json": {
     "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/game-arena/leaderboard",
-    "capturedAt": "2026-11-10T02:15:50.508921+00:00",
-    "rawDownloadSha256": "52cc84e5aca930f2f243030d5a640515280ac8abd9c1ee7f4ea54477eddd3fd2",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/game-arena-download.json",
-    "sourceSha256": "698be7f5617f47ffcf5e6fe935ec944181c564d9c252cd5f4f9e00d850e5b1a2",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "request": null,
+    "capturedAt": "2026-11-16T02:06:16.878Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/game-arena-download.json",
+    "sourceSha256": "3da12ec5f232057e02617d66adb79f6ce275706098a476754aafc4fd51b7e950"
   },
   "chess-text-download.json": {
     "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/chess-text/leaderboard",
-    "capturedAt": "2026-11-10T02:15:50.527337+00:00",
-    "rawDownloadSha256": "03ac5ae19ca708f20ee53645f3c54669b4747a55382f56ae6a0b9796789ed98d",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/chess-text-download.json",
-    "sourceSha256": "0dbcbbce136b0865b71b3f5108cdfef0900a6729d67601b9a41d7004cf93b3c6",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "request": null,
+    "capturedAt": "2026-11-16T02:06:18.491Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/chess-text-download.json",
+    "sourceSha256": "c36511143a065b9741cfb39fdd1cb51383506fd3c5bf23e71a5c4d42ec090911"
   },
   "go-download.json": {
     "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/go/leaderboard",
-    "capturedAt": "2026-11-10T02:15:50.543048+00:00",
-    "rawDownloadSha256": "4d4aa69e70b62367e315b16ae6c877b6601711fcc72b7d97635965fc38de6123",
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/go-download.json",
-    "sourceSha256": "1dd36f7450e17b7e94ed6881d7aa29d861d921721119933a8a40a26270e2c146",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "request": null,
+    "capturedAt": "2026-11-16T02:06:19.954Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/go-download.json",
+    "sourceSha256": "9ee912d77ce4005b70206e0962a6efeccb02d557c83e3793506455474c6fde53"
   },
   "poker-heads-up-download.json": {
     "url": "https://www.kaggle.com/api/v1/benchmarks/kaggle/poker-heads-up/leaderboard",
@@ -277,7 +269,6 @@
     "serialization": "Decoded public JSON serialized with two-space indentation"
   },
   "kaggle-protocol.json": {
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/kaggle-protocol.json",
     "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
     "request": {
       "benchmarkVersionIdentifier": {
@@ -286,12 +277,11 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:27:33.181Z",
-    "sourceSha256": "ed27fe6b5ddb1c8551bf5d9526b31d286a4e7619593bb6ebf2ac3b4625fba3b3",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:16.577Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/kaggle-protocol.json",
+    "sourceSha256": "ed27fe6b5ddb1c8551bf5d9526b31d286a4e7619593bb6ebf2ac3b4625fba3b3"
   },
   "chess-text-pages.json": {
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/chess-text-pages.json",
     "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
     "request": {
       "benchmarkVersionIdentifier": {
@@ -300,12 +290,11 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:27:33.447Z",
-    "sourceSha256": "ea28132fb8c20434fc7beb3ca9d83a24fc6a4d4e69b6a653872f99966d6cfbcd",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:17.963Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/chess-text-pages.json",
+    "sourceSha256": "ea28132fb8c20434fc7beb3ca9d83a24fc6a4d4e69b6a653872f99966d6cfbcd"
   },
   "go-pages.json": {
-    "path": "data/sources/official-leaderboards/2026-11-10-followup/go-pages.json",
     "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages",
     "request": {
       "benchmarkVersionIdentifier": {
@@ -314,9 +303,9 @@
         }
       }
     },
-    "capturedAt": "2026-11-10T02:27:33.706Z",
-    "sourceSha256": "fb5a3c7319a2d2ece4457d1a921d56a66a293278fe25341e5274f07b5dddfbe6",
-    "serialization": "Decoded public JSON serialized with two-space indentation"
+    "capturedAt": "2026-11-16T02:06:19.614Z",
+    "path": "data/sources/official-leaderboards/weekly-2026-11-16T020631.943738_0000/go-pages.json",
+    "sourceSha256": "fb5a3c7319a2d2ece4457d1a921d56a66a293278fe25341e5274f07b5dddfbe6"
   },
   "poker-heads-up-pages.json": {
     "path": "data/sources/official-leaderboards/2026-11-10-followup/poker-heads-up-pages.json",
