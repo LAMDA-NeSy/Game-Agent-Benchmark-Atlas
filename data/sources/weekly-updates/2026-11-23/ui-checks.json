@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-11-23T02:25:47.143Z",
+  "results": [
+    {
+      "id": "duellab-gamebench2",
+      "lang": "zh",
+      "width": 1440,
+      "title": "DuelLab GameBench 2",
+      "date": "成绩数据更新\n2026-11-21 UTC",
+      "rows": 50,
+      "tracks": 5,
+      "overflow": false,
+      "pending": true,
+      "snapshot": "2026-11-23T02:20:24.989105+00:00"
+    },
+    {
+      "id": "duellab-gamebench2",
+      "interaction": "Pagination: 50 + 50 + 27 = 127 rows",
+      "passed": true
+    },
+    {
+      "id": "sc2-division-9",
+      "lang": "en",
+      "width": 1440,
+      "title": "SC2 AI Arena",
+      "date": "Results updated\nLatest match date unverified",
+      "rows": 21,
+      "tracks": 9,
+      "overflow": false,
+      "pending": true,
+      "snapshot": "2026-11-23T02:19:03.300960+00:00"
+    },
+    {
+      "id": "chessbench-all",
+      "lang": "zh",
+      "width": 1440,
+      "title": "ChessBench",
+      "date": "成绩数据更新\n2026-10-26 UTC",
+      "rows": 32,
+      "tracks": 2,
+      "overflow": false,
+      "pending": true,
+      "snapshot": "2026-11-02T05:30:26.055908+00:00"
+    },
+    {
+      "id": "duellab-variants",
+      "lang": "zh",
+      "width": 390,
+      "title": "DuelLab GameBench 2",
+      "date": "成绩数据更新\n2026-11-21 UTC",
+      "rows": 50,
+      "tracks": 5,
+      "overflow": false,
+      "pending": true,
+      "snapshot": "2026-11-23T02:20:24.989105+00:00"
+    }
+  ],
+  "benchmarkCountdown": "Benchmark 同步\n距下次同步 6天 23小时 35分\n每周一 10:00 · 北京时间\n最近完成 2026/11/23 10:23",
+  "schedule": {
+    "benchmarks": {
+      "nextScheduledAt": "2026-11-30T02:00:00Z",
+      "lastCompletedAt": "2026-11-23T02:23:57.919989+00:00",
+      "report": "data/sources/weekly-updates/2026-11-23/report.json"
+    },
+    "leaderboards": {
+      "lastCompletedAt": "2026-11-16T02:18:18.996722+00:00",
+      "nextScheduledAt": "2026-11-23T02:00:00Z",
+      "report": "data/sources/weekly-updates/2026-11-16/report.json"
+    }
+  },
+  "pageErrors": []
+}

@@ -1,0 +1,46 @@
+{
+  "scheduledAt": "2026-11-23T02:00:00Z",
+  "checkedOn": "2026-11-23",
+  "streams": {
+    "benchmarks": {
+      "status": "complete",
+      "report": "benchmark-checks.json",
+      "completedAt": "2026-11-23T02:23:57.919989+00:00"
+    },
+    "leaderboards": {
+      "status": "partial",
+      "report": "leaderboard-checks.json",
+      "deadlineAdvanced": false,
+      "lastCompletedAtPreserved": "2026-11-16T02:18:18.996722+00:00",
+      "nextScheduledAtPreserved": "2026-11-23T02:00:00Z"
+    }
+  },
+  "evidence": [
+    "retrievals.json",
+    "retrievals-extra.json",
+    "public-interfaces-021840.json",
+    "score-table-checks.json",
+    "accepted-score-updates.json",
+    "protocol-checks.json",
+    "chessbench-retry.json",
+    "ui-checks.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "command": "npm run check",
+    "tests": 63,
+    "passed": 63,
+    "failed": 0,
+    "uiReport": "ui-checks.json",
+    "visualReview": {
+      "desktop": "1440px: source navigation, results date and table alignment verified",
+      "mobile": "390px: no document overflow; source navigation and score table remain scrollable"
+    },
+    "dataIntegrity": "Only the DuelLab and SC2 accepted boards changed; unchanged and unavailable sources retain accepted snapshots and result dates."
+  },
+  "publication": {
+    "target": "GitHub Pages",
+    "workflow": ".github/workflows/pages.yml",
+    "verification": "Verify the workflow and published artifacts for the commit containing this report."
+  }
+}

@@ -1,22 +1,22 @@
 {
   "duellab.csv.gz": {
-    "path": "data/sources/official-leaderboards/2026-11-16/duellab.csv.gz",
-    "capturedAt": "2026-11-16T02:09:28.876309+00:00",
-    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/leaderboard.csv",
-    "sourceSha256": "da563fd5a9c9e2a8c05729e0f8c1273aa4bb965077b8efc838914a92af8d2488"
+    "path": "data/sources/official-leaderboards/2026-11-23/duellab.csv.gz",
+    "capturedAt": "2026-11-23T02:20:24.989105+00:00",
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/leaderboard.csv",
+    "sourceSha256": "763f164934f6590fabd1e06f75059b186365713c81985deaca2469ce535a78e9"
   },
   "duellab-release.json": {
-    "path": "data/sources/official-leaderboards/2026-11-16/duellab-release.json",
-    "capturedAt": "2026-11-16T02:09:27.279952+00:00",
-    "url": "https://benchmarks.duellab.org/releases/gb2-20261114-ca113f475f5e/release-manifest.json",
-    "sourceSha256": "4be0a1191a38b15adcff9d44d926babf91e419adbeeacefd21e820328fea5058"
+    "path": "data/sources/official-leaderboards/2026-11-23/duellab-release.json",
+    "capturedAt": "2026-11-23T02:20:20.598690+00:00",
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/release-manifest.json",
+    "sourceSha256": "1d0185aaf0af4997d87f5644eb7e128cf6fb9a1ffcdff735b8053e3542e95420"
   },
   "sc2-recap.json": {
-    "path": "data/sources/official-leaderboards/2026-11-16/sc2-recap.json",
-    "capturedAt": "2026-11-16T02:07:40.241406+00:00",
+    "path": "data/sources/official-leaderboards/2026-11-23/sc2-recap.json",
+    "capturedAt": "2026-11-23T02:19:03.300960+00:00",
     "url": "https://aiarenarecap.com/api/ladder.json",
-    "sourceSha256": "2f56f366a7788276f18eb8f744aac045c42ab3bce3d248e55b059e88b3be0921",
-    "mirrorSyncedAt": "2026-11-16T02:07:00Z",
+    "sourceSha256": "29c18053c6bde950eb02ee0078e334416a9bbfd1c959ddb13f37d4c2063bee00",
+    "mirrorSyncedAt": "2026-11-23T02:17:00Z",
     "mirrorSyncedAtPrecision": "minute; rendered source page"
   },
   "kaggle-meta.json": {

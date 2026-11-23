@@ -1,0 +1,67 @@
+{
+  "status": "partial",
+  "sourcesChecked": 19,
+  "sourcesSucceeded": 18,
+  "checkedSourceIds": [
+    "kaggle",
+    "duellab",
+    "chessbench",
+    "starskirmish",
+    "sc2",
+    "arc",
+    "balrog",
+    "tales",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "updated": [
+    "DuelLab GameBench 2",
+    "SC2 AI Arena 2026 Season 2"
+  ],
+  "unchanged": [
+    "Kaggle Game Arena five tracks",
+    "TextArena Balanced Subset",
+    "BALROG",
+    "Orak",
+    "TALES",
+    "GAMEBoT",
+    "LMGame-Bench",
+    "VideoGameBench",
+    "StarSkirmish",
+    "ARC-AGI-3 public standings",
+    "PGG",
+    "Procgen 2020",
+    "NetHack 2021",
+    "Melting Pot 2023",
+    "MineRL 2021",
+    "PokeAgent 2025"
+  ],
+  "unresolved": [
+    {
+      "source": "ChessBench",
+      "reason": "All four official URLs closed the TLS connection; fresh signed-out browser also returned ERR_CONNECTION_CLOSED. Could not establish current scores or protocol. Kept accepted 18-model / 32-setup data and timestamps.",
+      "urls": [
+        "https://chessbench.org/",
+        "https://chessbench.org/data",
+        "https://chessbench.org/data/leaderboard.json",
+        "https://chessbench.org/methodology"
+      ],
+      "retryEvidence": "chessbench-retry.json"
+    }
+  ],
+  "publicInterfaceReport": "public-interfaces-021840.json",
+  "acceptedChanges": "accepted-score-updates.json",
+  "scoreEvidence": "score-table-checks.json",
+  "protocolEvidence": "protocol-checks.json",
+  "deadlineAdvanced": false,
+  "privacy": "Only public score/protocol payloads captured; no client keys, auth headers or cookies stored."
+}

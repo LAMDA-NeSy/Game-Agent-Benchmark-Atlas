@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://chessbench.org/",
+    "status": "failed",
+    "capturedAt": "2026-11-23T02:20:28.533Z",
+    "error": "Error: page.goto: net::ERR_CONNECTION_CLOSED at https://chessbench.org/\nCall log:\n  - navigating to \"https://chessbench.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "url": "https://chessbench.org/data",
+    "status": "failed",
+    "capturedAt": "2026-11-23T02:20:28.772Z",
+    "error": "Error: page.goto: net::ERR_CONNECTION_CLOSED at https://chessbench.org/data\nCall log:\n  - navigating to \"https://chessbench.org/data\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "url": "https://chessbench.org/data/leaderboard.json",
+    "status": "failed",
+    "capturedAt": "2026-11-23T02:20:28.974Z",
+    "error": "Error: page.goto: net::ERR_CONNECTION_CLOSED at https://chessbench.org/data/leaderboard.json\nCall log:\n  - navigating to \"https://chessbench.org/data/leaderboard.json\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "url": "https://chessbench.org/methodology",
+    "status": "failed",
+    "capturedAt": "2026-11-23T02:20:29.233Z",
+    "error": "Error: page.goto: net::ERR_CONNECTION_CLOSED at https://chessbench.org/methodology\nCall log:\n  - navigating to \"https://chessbench.org/methodology\", waiting until \"domcontentloaded\"\n"
+  }
+]

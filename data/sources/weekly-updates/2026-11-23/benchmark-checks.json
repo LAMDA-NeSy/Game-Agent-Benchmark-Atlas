@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "checkedAt": "2026-11-23T02:23:29.472226+00:00",
+  "collection": "Existing unified literature catalog",
+  "collectionSha256": "4e2bf8bad0f14de92b3b112826b3df364c7ac1f8c16829d3941184f7874d0277",
+  "collectionRecords": 364,
+  "publicCatalogRecords": 363,
+  "sharedRecords": 363,
+  "comparedBibliographicFields": [
+    "id",
+    "short",
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "category",
+    "game",
+    "source_url",
+    "verified_source_url"
+  ],
+  "changedBibliographicRecords": [],
+  "newEvaluationResources": 0,
+  "excluded": [
+    {
+      "id": "SURVEY364",
+      "title": "Towards Generalist Game Players: An Investigation of Foundation Models in the Game Multiverse",
+      "source": "https://arxiv.org/abs/2605.09965",
+      "reason": "The freshly checked official abstract describes a survey; it does not introduce an evaluation resource."
+    }
+  ],
+  "runtimeEvaluationExecuted": false,
+  "protocolChecks": [
+    {
+      "id": "MiniGrid",
+      "url": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/master/README.md",
+      "retrievedAt": "2026-11-23T02:19:09.286358+00:00",
+      "sha256": "c587cc5dc6ccca783e5ab02528c586764b8aa37da39f333f017df6ebe42d8575",
+      "result": "Gymnasium-compatible discrete gridworlds confirmed against current README and v3.2.0 README. No catalog correction identified.",
+      "status": 200,
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "Crafter",
+      "url": "https://raw.githubusercontent.com/danijar/crafter/main/README.md",
+      "retrievedAt": "2026-11-23T02:19:08.838337+00:00",
+      "sha256": "cc09873f584c2bcfcface362f0eb386121b1bb14d02d13b0ec67ba8bb0bf8c47",
+      "result": "README byte-identical: 22 achievement success rates and geometric-mean score under 1M steps; training reward is distinct from reporting score.",
+      "status": 200,
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "ScienceWorld",
+      "url": "https://raw.githubusercontent.com/allenai/ScienceWorld/main/README.md",
+      "retrievedAt": "2026-11-23T02:19:09.777401+00:00",
+      "sha256": "2cdb71716ca2b4b6a34bdadf67f4673b511e489bb2c4143fe0b6be6a5aef7d73",
+      "result": "README byte-identical: 1.3.0 deterministic enumeration and version comparability note already recorded in the archive/protocol. Do not reassign TALES results to 1.3.0.",
+      "status": 200,
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "TextArena",
+      "url": "https://raw.githubusercontent.com/TextArena/TextArena/main/README.md",
+      "retrievedAt": "2026-11-23T02:19:09.177275+00:00",
+      "sha256": "986b0cf8dfdabd11a699f1bcb2bbf2ecac10b5394309332a946239c4a87982b0",
+      "result": "Current README confirms text-based single/two/multi-player environments; online historical Balanced Subset results are not evidence for every shipped environment.",
+      "status": 200,
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "OpenSpiel",
+      "url": "https://openspiel.readthedocs.io/en/latest/api_reference.html",
+      "retrievedAt": "2026-11-23T02:19:10.781902+00:00",
+      "sha256": "99c0e96a5c3fedfacaf38b6dbafd298f3ddfcb8834c92598adfd03dc2e53cdfb",
+      "result": "Official API reference confirms state-level action, rewards/returns and terminal-state operations; no new resource or existing catalog correction identified.",
+      "status": 200,
+      "wholeResponseUnchanged": true
+    },
+    {
+      "id": "PettingZoo",
+      "url": "https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/master/README.md",
+      "retrievedAt": "2026-11-23T02:19:09.581803+00:00",
+      "sha256": "23570128a4eecf9c4229b9c71c6902bd50729266e7e7b3d83b7cbd07a1c33169",
+      "result": "Official README confirms agent_iter/last/step turn handling, per-agent termination/truncation and rewards; no catalog correction identified.",
+      "status": 200,
+      "wholeResponseUnchanged": true
+    }
+  ],
+  "exclusionEvidence": {
+    "url": "https://arxiv.org/abs/2605.09965",
+    "retrievedAt": "2026-11-23T02:19:08.320802+00:00",
+    "sha256": "1240858c6e4b58d14798c81ce2fb543a868629d19825f5d1cb6946a3e630b1a0",
+    "status": 200
+  },
+  "duplicateIds": 0,
+  "synchronization": "No added or changed catalog records; existing game, theme, task/protocol references and filter counts validated by the site build and tests."
+}

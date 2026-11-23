@@ -1,0 +1,45 @@
+[
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/release-manifest.json",
+    "boards": [],
+    "startedAt": "2026-11-23T02:20:19.471659+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/release-manifest.json",
+    "contentType": "application/json",
+    "lastModified": null,
+    "sha256": "1d0185aaf0af4997d87f5644eb7e128cf6fb9a1ffcdff735b8053e3542e95420",
+    "bytes": 301062,
+    "retrievedAt": "2026-11-23T02:20:20.598690+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/leaderboard.csv",
+    "boards": [],
+    "startedAt": "2026-11-23T02:20:20.599235+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/leaderboard.csv",
+    "contentType": "text/csv; charset=utf-8",
+    "lastModified": null,
+    "sha256": "763f164934f6590fabd1e06f75059b186365713c81985deaca2469ce535a78e9",
+    "bytes": 9013240,
+    "retrievedAt": "2026-11-23T02:20:24.989105+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/data-dictionary",
+    "boards": [],
+    "startedAt": "2026-11-23T02:20:24.992054+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/data-dictionary",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "8f3310047aedf8ce1ad48d9f565519532cd7c000586a463446b4c0ce25924438",
+    "bytes": 76238,
+    "retrievedAt": "2026-11-23T02:20:25.854901+00:00",
+    "previousResponseSha256": null,
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  }
+]
