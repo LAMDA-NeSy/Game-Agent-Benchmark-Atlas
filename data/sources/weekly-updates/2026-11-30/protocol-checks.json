@@ -1,0 +1,152 @@
+[
+  {
+    "source": "BALROG",
+    "url": "https://balrogai.com/submit.html",
+    "retrievedAt": "2026-11-30T02:04:58.734160+00:00",
+    "sha256": "930b1b6a68b43a7f7d48cd0275a0183ee03e2d7404fb97c4e0ce513030675a03",
+    "status": 200,
+    "result": "Submission protocol byte-identical; keep LLM and VLM tracks separate.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "Orak",
+    "url": "https://raw.githubusercontent.com/krafton-ai/Orak/release/docs/submission_guideline.md",
+    "retrievedAt": "2026-11-30T02:06:32.771601+00:00",
+    "sha256": "d84358d6934e68574298940f5a0c59d4bb24118eeb0154f2a208b2a0708a5eaa",
+    "status": 200,
+    "result": "Retried official GitHub page and read raw submission guide: logs for all 12 games, default agent and text-state modality.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "DuelLab",
+    "url": "https://benchmarks.duellab.org/methodology",
+    "retrievedAt": "2026-11-30T02:04:59.569420+00:00",
+    "sha256": "ca15534040da5948c465148d7125db697a5eaab1e5e36eb2d255c6fcfa291748",
+    "status": 200,
+    "result": "Same declared benchmark, scoring, reasoning and rating policy IDs in the new fixed release; headline counts model-caused failures. New release retained separately.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "SC2 AI Arena",
+    "url": "https://aiarena.net/wiki/ladders/",
+    "retrievedAt": "2026-11-30T02:05:00.091612+00:00",
+    "sha256": "28b1f21da1a8d899ec3f1145ba60aa8b57fd8c8344778e310c031b7aeec689e9",
+    "status": 200,
+    "result": "Official rules byte-identical; current mirror remains 2026 Season 2 and now has 11 divisions. Results retain source ranks and native metrics.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "ARC-AGI-3",
+    "url": "https://arcprize.org/competitions/2026/arc-agi-3",
+    "retrievedAt": "2026-11-30T02:05:01.157908+00:00",
+    "sha256": "05b6bef9a9d6bfb221fa881fc0e8534cfa58130259a3cb6acf1aa6edcf009158",
+    "status": 200,
+    "result": "Competition finished; official results announcement remains December 4. Current public standings are not relabeled final.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "TALES",
+    "url": "https://raw.githubusercontent.com/microsoft/tale-suite/main/README.md",
+    "retrievedAt": "2026-11-30T02:06:33.663920+00:00",
+    "sha256": "de589d7239fc9bb3f0252f502026449b2c75fd75dd027b34313eb6231182f8e9",
+    "status": 200,
+    "result": "Official project retains text-agent framework evaluations, including ScienceWorld. Five framework columns and all 40 score rows match accepted tables.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "LMGame-Bench",
+    "url": "https://huggingface.co/spaces/lmgame/lmgame_bench/raw/main/data_visualization.py",
+    "retrievedAt": "2026-11-30T02:05:06.497657+00:00",
+    "sha256": "11f5d56996d19ecda68d0e45787a80e826a5b94ae855a5e5f09c20d74ccc5c72",
+    "status": 200,
+    "result": "Per-game normalization implementation byte-identical; all 24 model rows unchanged.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "VideoGameBench",
+    "url": "https://antimlabs.com/vgbench",
+    "retrievedAt": "2026-11-30T02:05:01.862654+00:00",
+    "sha256": "3e595b0bfad23d4aa4442f54dd61533ff897b880d6343ce54530e5c93bb28fd7",
+    "status": 200,
+    "result": "Full uses real-time play; Lite pauses during model inference. Full scores unchanged, keep the configurations separate.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "GAMEBoT",
+    "url": "https://visual-ai.github.io/gamebot/",
+    "retrievedAt": "2026-11-30T02:05:01.224053+00:00",
+    "sha256": "83d03900190eaff54964bbecf0307f3209287af2a87ffecc483f36e045871db0",
+    "status": 200,
+    "result": "Official project page and score table unchanged; eight game columns and source average retained.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "Procgen 2020",
+    "url": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition",
+    "retrievedAt": "2026-11-30T02:05:03.509352+00:00",
+    "sha256": "6cbd3635bf7e1a3b59ed6697b9a977f2e3068cf6b79cb23ea56fd3a78e9f06e5",
+    "status": 200,
+    "result": "Historical generalization track: mean normalized return with fixed sample/compute budgets and held-out levels. Original round/track IDs preserved.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "NetHack 2021",
+    "url": "https://nethackchallenge.com/report.html",
+    "retrievedAt": "2026-11-30T02:05:02.858604+00:00",
+    "sha256": "82fb5c5663683fd294accf2d255e2a8a5e3f4a79998bd2fd3ef798a127e4ef02",
+    "status": 200,
+    "result": "Official final report byte-identical; retain source median/mean scores and overall track.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "MineRL 2021",
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition",
+    "retrievedAt": "2026-11-30T02:05:05.461114+00:00",
+    "sha256": "40ca5758cede4682b7c7bfdcb54f6fbe6b92d04f92b3ab6d82bf6837172e843c",
+    "status": 200,
+    "result": "Historical Research track uses obfuscated environments and an 8M sample budget; average episode reward includes intermediate rewards, not just diamond success.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "Melting Pot 2023",
+    "url": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023",
+    "retrievedAt": "2026-11-30T02:05:04.185975+00:00",
+    "sha256": "94a4ae9ed364f078533f7b84cb73ca5bc2d86760d4a6d8d7bfc0a4bf1d044b1e",
+    "status": 200,
+    "result": "Held-out scenarios use focal per-capita rewards normalized to MP2.0 baselines, then aggregate within substrate and across four substrates.",
+    "wholeResponseUnchanged": false
+  },
+  {
+    "source": "PGG",
+    "url": "https://raw.githubusercontent.com/lechmazur/pgg_bench/main/README.md",
+    "retrievedAt": "2026-11-30T02:05:04.689644+00:00",
+    "sha256": "865184383e0ea5bd2cc1c4b640427043a728f855421a3f1047b7bfa5c2b48f7f",
+    "status": 200,
+    "result": "Full protocol/results README byte-identical; source TrueSkill and public-goods-game settings retained.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "PokeAgent 2025",
+    "url": "https://pokeagent.github.io/track1.html",
+    "retrievedAt": "2026-11-30T02:05:05.278582+00:00",
+    "sha256": "a264b6c77bb924d5552f2abfd9d23c53897b3fddd241560f37f6ab758149822d",
+    "status": 200,
+    "result": "Battle and speedrunning pages and raw score JSONs byte-identical; separate game-generation and speedrunning protocols retained.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "StarSkirmish",
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "retrievedAt": "2026-11-30T02:04:59.998060+00:00",
+    "sha256": "6f96785ce02e64a6eda52496a8694a6737b47d50f21d3c2a490b0c5d7cf473b0",
+    "status": 200,
+    "result": "v0.2 page and data payload byte-identical; five independent one-hour policy-development runs per model retained.",
+    "wholeResponseUnchanged": true
+  },
+  {
+    "source": "ChessBench",
+    "status": "failed",
+    "result": "All four official URLs closed TLS connections in HTTP requests and a fresh signed-out browser. Accepted protocol and 18-model / 32-setup data retained.",
+    "evidence": "chessbench-retry.json"
+  }
+]

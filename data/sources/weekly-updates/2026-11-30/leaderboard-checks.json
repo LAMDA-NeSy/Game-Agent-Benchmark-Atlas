@@ -1,0 +1,66 @@
+{
+  "status": "partial",
+  "sourcesChecked": 19,
+  "sourcesSucceeded": 18,
+  "checkedSourceIds": [
+    "kaggle",
+    "duellab",
+    "chessbench",
+    "starskirmish",
+    "sc2",
+    "arc",
+    "balrog",
+    "tales",
+    "orak",
+    "lmgame",
+    "videogamebench",
+    "gamebot",
+    "procgen",
+    "nethack",
+    "minerl",
+    "meltingpot",
+    "textarena",
+    "pgg",
+    "pokeagent"
+  ],
+  "updated": [
+    "Kaggle Game Arena unified, Chess and Go",
+    "DuelLab GameBench 2",
+    "SC2 AI Arena 2026 Season 2"
+  ],
+  "unchanged": [
+    "Kaggle Poker and Werewolf",
+    "TextArena Balanced Subset",
+    "BALROG",
+    "Orak",
+    "TALES",
+    "GAMEBoT",
+    "LMGame-Bench",
+    "VideoGameBench",
+    "StarSkirmish",
+    "ARC-AGI-3 public standings",
+    "PGG",
+    "Procgen 2020",
+    "NetHack 2021",
+    "Melting Pot 2023",
+    "MineRL 2021",
+    "PokeAgent 2025"
+  ],
+  "unresolved": [
+    {
+      "source": "ChessBench",
+      "reason": "Official homepage, data page, JSON and methodology fail with TLS closure; fresh signed-out browser confirms ERR_CONNECTION_CLOSED. Existing scores, source dates and protocol preserved.",
+      "evidence": "chessbench-retry.json"
+    }
+  ],
+  "resolvedRetries": [
+    "Orak GitHub submission guide initially returned 503; retry and raw official guide succeeded.",
+    "Auxiliary OpenSpiel GitHub API page initially returned 503; retry succeeded and canonical API documentation was unchanged."
+  ],
+  "publicInterfaceReport": "public-interfaces-020408.json",
+  "acceptedChanges": "accepted-score-updates.json",
+  "scoreEvidence": "score-table-checks.json",
+  "protocolEvidence": "protocol-checks.json",
+  "deadlineAdvanced": false,
+  "privacy": "No client keys, authentication headers or cookies captured. ARC response projected to leaderboard evidence only; unrelated team profile fields omitted."
+}

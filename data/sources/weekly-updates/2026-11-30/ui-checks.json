@@ -1,0 +1,108 @@
+{
+  "checkedAt": "2026-11-30T02:14:37.429Z",
+  "results": [
+    {
+      "id": "kaggle-game-arena",
+      "lang": "zh",
+      "width": 1440,
+      "title": "Kaggle Game Arena",
+      "date": "成绩数据更新\n2026-11-24 UTC",
+      "rows": 46,
+      "tracks": 5,
+      "overflow": false,
+      "pending": true
+    },
+    {
+      "id": "kaggle-chess",
+      "interaction": "track selection",
+      "rows": 46,
+      "passed": true
+    },
+    {
+      "id": "kaggle-go",
+      "interaction": "track selection",
+      "rows": 43,
+      "passed": true
+    },
+    {
+      "id": "duellab-gamebench2",
+      "lang": "zh",
+      "width": 1440,
+      "title": "DuelLab GameBench 2",
+      "date": "成绩数据更新\n2026-11-24 UTC",
+      "rows": 50,
+      "tracks": 5,
+      "overflow": false,
+      "pending": true
+    },
+    {
+      "id": "duellab-gamebench2",
+      "interaction": "Pagination: 50 + 50 + 27 = 127",
+      "passed": true
+    },
+    {
+      "id": "sc2-division-11",
+      "lang": "en",
+      "width": 1440,
+      "title": "SC2 AI Arena",
+      "date": "Results updated\nLatest match date unverified",
+      "rows": 20,
+      "tracks": 11,
+      "overflow": false,
+      "pending": true
+    },
+    {
+      "id": "sc2-division-10",
+      "interaction": "new division selected",
+      "rows": 19,
+      "passed": true
+    },
+    {
+      "id": "chessbench-all",
+      "lang": "zh",
+      "width": 1440,
+      "title": "ChessBench",
+      "date": "成绩数据更新\n2026-10-26 UTC",
+      "rows": 32,
+      "tracks": 2,
+      "overflow": false,
+      "pending": true
+    },
+    {
+      "id": "sc2-division-11",
+      "lang": "zh",
+      "width": 390,
+      "title": "SC2 AI Arena",
+      "date": "成绩更新时间\n最近对局时间待核实",
+      "rows": 20,
+      "tracks": 11,
+      "overflow": false,
+      "pending": true
+    },
+    {
+      "id": "kaggle-go",
+      "lang": "zh",
+      "width": 390,
+      "title": "Kaggle Game Arena",
+      "date": "成绩数据更新\n2026-11-24 UTC",
+      "rows": 43,
+      "tracks": 5,
+      "overflow": false,
+      "pending": true
+    }
+  ],
+  "benchmarkCountdown": "Benchmark 同步\n距下次同步 6天 23小时 46分\n每周一 10:00 · 北京时间\n最近完成 2026/11/30 10:11",
+  "schedule": {
+    "benchmarks": {
+      "lastCompletedAt": "2026-11-30T02:11:19.978710+00:00",
+      "nextScheduledAt": "2026-12-07T02:00:00Z",
+      "report": "data/sources/weekly-updates/2026-11-30/report.json"
+    },
+    "leaderboards": {
+      "lastCompletedAt": "2026-11-16T02:18:18.996722+00:00",
+      "nextScheduledAt": "2026-11-23T02:00:00Z",
+      "report": "data/sources/weekly-updates/2026-11-16/report.json"
+    }
+  },
+  "pageErrors": []
+}

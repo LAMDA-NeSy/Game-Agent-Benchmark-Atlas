@@ -1,0 +1,1082 @@
+[
+  {
+    "url": "https://balrogai.com/",
+    "boards": [
+      "balrog-llm",
+      "balrog-vlm"
+    ],
+    "startedAt": "2026-11-30T02:04:57.536551+00:00",
+    "status": 200,
+    "finalUrl": "https://balrogai.com/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Sun, 20 Sep 2026 20:36:32 GMT",
+    "sha256": "9d14a3ad953686cc3ce03ef5b73e8bdcbc5dc4f464299449556d1107cd99deec",
+    "bytes": 145105,
+    "retrievedAt": "2026-11-30T02:04:59.574909+00:00",
+    "previousResponseSha256": "9d14a3ad953686cc3ce03ef5b73e8bdcbc5dc4f464299449556d1107cd99deec",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 2
+  },
+  {
+    "url": "https://balrogai.com/submit.html",
+    "boards": [
+      "balrog-llm",
+      "balrog-vlm"
+    ],
+    "startedAt": "2026-11-30T02:04:57.536858+00:00",
+    "status": 200,
+    "finalUrl": "https://balrogai.com/submit.html",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Sun, 20 Sep 2026 20:36:32 GMT",
+    "sha256": "930b1b6a68b43a7f7d48cd0275a0183ee03e2d7404fb97c4e0ce513030675a03",
+    "bytes": 16211,
+    "retrievedAt": "2026-11-30T02:04:58.734160+00:00",
+    "previousResponseSha256": "930b1b6a68b43a7f7d48cd0275a0183ee03e2d7404fb97c4e0ce513030675a03",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 0
+  },
+  {
+    "url": "https://github.com/balrog-ai/BALROG",
+    "boards": [
+      "balrog-llm",
+      "balrog-vlm"
+    ],
+    "startedAt": "2026-11-30T02:04:57.536936+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/balrog-ai/BALROG",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "a309cf848f442ba0ac593480ae38650f384641a4185ed023fac5652c400f2f5c",
+    "bytes": 252716,
+    "retrievedAt": "2026-11-30T02:04:58.772658+00:00",
+    "previousResponseSha256": "cf3278b09a4b72283cce9a89e110dfe94416cae92ebfcfe013e84a6176b0bbd0",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://github.com/balrog-ai/experiments",
+    "boards": [
+      "balrog-llm",
+      "balrog-vlm"
+    ],
+    "startedAt": "2026-11-30T02:04:57.536988+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/balrog-ai/experiments",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "8140bf5f900f5e8359f5067efaf5226f8a93f080aeea019112c2fa18efbba734",
+    "bytes": 225961,
+    "retrievedAt": "2026-11-30T02:04:58.809371+00:00",
+    "previousResponseSha256": "d5665d46b1b3f01b2031bfaba387206b9c3c13807ac21189931ba6872e4de72e",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2411.13543",
+    "boards": [
+      "balrog-llm",
+      "balrog-vlm"
+    ],
+    "startedAt": "2026-11-30T02:04:57.537039+00:00",
+    "status": 200,
+    "finalUrl": "https://arxiv.org/abs/2411.13543",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Mon, 24 Aug 2026 19:56:35 GMT",
+    "sha256": "26bd9e1907ae99f32a6f210cf7225bb4fa8dfe17a9cd3880a4e8a1ad8419db5c",
+    "bytes": 44854,
+    "retrievedAt": "2026-11-30T02:04:57.915338+00:00",
+    "previousResponseSha256": "98537c5367505d1e6e187ff827dadf5f68e989253290fd557b4ac314b0bedb69",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://krafton-ai.github.io/orak-leaderboard/",
+    "boards": [
+      "orak-arena",
+      "orak-performance"
+    ],
+    "startedAt": "2026-11-30T02:04:57.537093+00:00",
+    "status": 200,
+    "finalUrl": "https://krafton-ai.github.io/orak-leaderboard/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Tue, 17 Jun 2025 01:26:32 GMT",
+    "sha256": "3ada8f0f812ba3876e5d80ac053b79531cd463f4cfae57c9ef45c834b5fb0953",
+    "bytes": 85889,
+    "retrievedAt": "2026-11-30T02:04:58.162863+00:00",
+    "previousResponseSha256": "3ada8f0f812ba3876e5d80ac053b79531cd463f4cfae57c9ef45c834b5fb0953",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 2
+  },
+  {
+    "url": "https://github.com/krafton-ai/Orak/blob/release/docs/submission_guideline.md",
+    "boards": [
+      "orak-arena",
+      "orak-performance"
+    ],
+    "startedAt": "2026-11-30T02:04:57.537143+00:00",
+    "status": "failed",
+    "error": "HTTP Error 503: Service Unavailable",
+    "retrievedAt": "2026-11-30T02:04:58.335557+00:00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://github.com/krafton-ai/Orak",
+    "boards": [
+      "orak-arena",
+      "orak-performance"
+    ],
+    "startedAt": "2026-11-30T02:04:57.537202+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/krafton-ai/Orak",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "aa3791844684132c3f620e518a4a09dfa18e677296ef63686cdd2df04389faba",
+    "bytes": 300767,
+    "retrievedAt": "2026-11-30T02:04:58.820710+00:00",
+    "previousResponseSha256": "808745003b38ebd75c5c1c681c799f63043b6dd9f85bdda53f0a5c925aac180c",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 3
+  },
+  {
+    "url": "https://arxiv.org/abs/2506.03610",
+    "boards": [
+      "orak-arena",
+      "orak-performance"
+    ],
+    "startedAt": "2026-11-30T02:04:57.924023+00:00",
+    "status": 200,
+    "finalUrl": "https://arxiv.org/abs/2506.03610",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Mon, 24 Aug 2026 19:47:52 GMT",
+    "sha256": "c0afabd615b2f7513eb3283796955a522e5cf86973deda9d0c9130e17a4d7f45",
+    "bytes": 43432,
+    "retrievedAt": "2026-11-30T02:04:58.182688+00:00",
+    "previousResponseSha256": "c0afabd615b2f7513eb3283796955a522e5cf86973deda9d0c9130e17a4d7f45",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 1
+  },
+  {
+    "url": "https://benchmarks.duellab.org/",
+    "boards": [
+      "duellab-balanced",
+      "duellab-baseline",
+      "duellab-gamebench2",
+      "duellab-intensive",
+      "duellab-variants"
+    ],
+    "startedAt": "2026-11-30T02:04:58.172804+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "564c5c002ea5a2061ce2607ea0d376579863c6daf40f7ae285437e8bd4deef5e",
+    "bytes": 658878,
+    "retrievedAt": "2026-11-30T02:05:00.143699+00:00",
+    "previousResponseSha256": "cd695994dd7655c3e97efa63e72263567a71ff75b5fbefafb4e30b13a41ec264",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 2
+  },
+  {
+    "url": "https://benchmarks.duellab.org/methodology",
+    "boards": [
+      "duellab-balanced",
+      "duellab-baseline",
+      "duellab-gamebench2",
+      "duellab-intensive",
+      "duellab-variants"
+    ],
+    "startedAt": "2026-11-30T02:04:58.187733+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/methodology",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "ca15534040da5948c465148d7125db697a5eaab1e5e36eb2d255c6fcfa291748",
+    "bytes": 46009,
+    "retrievedAt": "2026-11-30T02:04:59.569420+00:00",
+    "previousResponseSha256": "e0d7d6e89a8bb3b6deef6d578acd844b54e87e5d1f795e4e288ed1d6e623b447",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://chessbench.org/",
+    "boards": [
+      "chessbench-all",
+      "chessbench-best"
+    ],
+    "startedAt": "2026-11-30T02:04:58.335805+00:00",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>",
+    "retrievedAt": "2026-11-30T02:04:58.760314+00:00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://chessbench.org/data",
+    "boards": [
+      "chessbench-all",
+      "chessbench-best"
+    ],
+    "startedAt": "2026-11-30T02:04:58.734882+00:00",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>",
+    "retrievedAt": "2026-11-30T02:04:58.886748+00:00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "boards": [
+      "starskirmish-v02"
+    ],
+    "startedAt": "2026-11-30T02:04:58.760351+00:00",
+    "status": 200,
+    "finalUrl": "https://starskirmish.com/bench/v0-2/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "6f96785ce02e64a6eda52496a8694a6737b47d50f21d3c2a490b0c5d7cf473b0",
+    "bytes": 21944,
+    "retrievedAt": "2026-11-30T02:04:59.998060+00:00",
+    "previousResponseSha256": "6f96785ce02e64a6eda52496a8694a6737b47d50f21d3c2a490b0c5d7cf473b0",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 0
+  },
+  {
+    "url": "https://starskirmish.com/bench/v0-2/data.js?v=967d33a",
+    "boards": [
+      "starskirmish-v02"
+    ],
+    "startedAt": "2026-11-30T02:04:58.783855+00:00",
+    "status": 200,
+    "finalUrl": "https://starskirmish.com/bench/v0-2/data.js?v=967d33a",
+    "contentType": "application/javascript",
+    "lastModified": null,
+    "sha256": "2744d315ce7e0840ebc28bf2b7ce75617c102e11ae83c13152a10b2d22e4fa9b",
+    "bytes": 7701,
+    "retrievedAt": "2026-11-30T02:04:59.534238+00:00",
+    "previousResponseSha256": "2744d315ce7e0840ebc28bf2b7ce75617c102e11ae83c13152a10b2d22e4fa9b",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://aiarena.net/",
+    "boards": [
+      "sc2-ai-arena",
+      "sc2-division-2",
+      "sc2-division-3",
+      "sc2-division-4",
+      "sc2-division-5",
+      "sc2-division-6"
+    ],
+    "startedAt": "2026-11-30T02:04:58.820646+00:00",
+    "status": 200,
+    "finalUrl": "https://aiarena.net/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "2688ef029100c9e437bdddd3ada1063e5b75a35787059c6eb9462b3610b2e486",
+    "bytes": 4249,
+    "retrievedAt": "2026-11-30T02:04:59.920966+00:00",
+    "previousResponseSha256": "276c2c24352f319208eb4bdfd46def22c619b7bc2a09f2936de012c5b641e427",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://aiarenarecap.com/api/ladder.json",
+    "boards": [
+      "sc2-ai-arena",
+      "sc2-division-2",
+      "sc2-division-3",
+      "sc2-division-4",
+      "sc2-division-5",
+      "sc2-division-6"
+    ],
+    "startedAt": "2026-11-30T02:04:58.830426+00:00",
+    "status": 200,
+    "finalUrl": "https://aiarenarecap.com/api/ladder.json",
+    "contentType": "application/json",
+    "lastModified": null,
+    "sha256": "13d6e4e4d7c2098463883fe3f1fb5ea8abd5f78418c9eace71ce66e732551417",
+    "bytes": 64845,
+    "retrievedAt": "2026-11-30T02:05:00.504071+00:00",
+    "previousResponseSha256": "29c18053c6bde950eb02ee0078e334416a9bbfd1c959ddb13f37d4c2063bee00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://aiarena.net/wiki/ladders/",
+    "boards": [
+      "sc2-ai-arena",
+      "sc2-division-2",
+      "sc2-division-3",
+      "sc2-division-4",
+      "sc2-division-5",
+      "sc2-division-6"
+    ],
+    "startedAt": "2026-11-30T02:04:58.886794+00:00",
+    "status": 200,
+    "finalUrl": "https://aiarena.net/wiki/ladders/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "28b1f21da1a8d899ec3f1145ba60aa8b57fd8c8344778e310c031b7aeec689e9",
+    "bytes": 9584,
+    "retrievedAt": "2026-11-30T02:05:00.091612+00:00",
+    "previousResponseSha256": "28b1f21da1a8d899ec3f1145ba60aa8b57fd8c8344778e310c031b7aeec689e9",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 0
+  },
+  {
+    "url": "https://aiarenarecap.com/",
+    "boards": [
+      "sc2-ai-arena",
+      "sc2-division-2",
+      "sc2-division-3",
+      "sc2-division-4",
+      "sc2-division-5",
+      "sc2-division-6"
+    ],
+    "startedAt": "2026-11-30T02:04:59.534628+00:00",
+    "status": 200,
+    "finalUrl": "https://aiarenarecap.com/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "3bbdc29ab8386a325826bddb47e7fd14363c39ebad528114ad85aaeacdfede3b",
+    "bytes": 12009,
+    "retrievedAt": "2026-11-30T02:05:00.640542+00:00",
+    "previousResponseSha256": "9fe930a6fc022cd1d702e44e7f5edd231c33513ae1736d80d5cc0ee31dab15bf",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://arcprize.org/competitions/2026/arc-agi-3",
+    "boards": [
+      "arc-agi3-2026"
+    ],
+    "startedAt": "2026-11-30T02:04:59.588543+00:00",
+    "status": 200,
+    "finalUrl": "https://arcprize.org/competitions/2026/arc-agi-3",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "05b6bef9a9d6bfb221fa881fc0e8534cfa58130259a3cb6acf1aa6edcf009158",
+    "bytes": 46154,
+    "retrievedAt": "2026-11-30T02:05:01.157908+00:00",
+    "previousResponseSha256": "b8e8ecd1e8a238585d432fb529285c15a9895a850980a67491ad9f51d08d3934",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://microsoft.github.io/tale-suite/",
+    "boards": [
+      "tales"
+    ],
+    "startedAt": "2026-11-30T02:04:59.588939+00:00",
+    "status": 200,
+    "finalUrl": "https://microsoft.github.io/tale-suite/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Wed, 11 Nov 2026 17:13:56 GMT",
+    "sha256": "6e4c1399002c2c15140bb1eaf5398b2078be746da99f91a92265c57d89776e7e",
+    "bytes": 36788,
+    "retrievedAt": "2026-11-30T02:05:00.289574+00:00",
+    "previousResponseSha256": "6e4c1399002c2c15140bb1eaf5398b2078be746da99f91a92265c57d89776e7e",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 2
+  },
+  {
+    "url": "https://github.com/microsoft/tale-suite",
+    "boards": [
+      "tales"
+    ],
+    "startedAt": "2026-11-30T02:04:59.922598+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/microsoft/tale-suite",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "ef22cd9564bf5c4da9e80b80e5787234aecc832e5df64593324a3613d262492f",
+    "bytes": 351539,
+    "retrievedAt": "2026-11-30T02:05:01.380971+00:00",
+    "previousResponseSha256": "9d3a154d1a8e5e68924833b789f79e4bbe4849737e4a186771babfefd077e4fc",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://chessbench.org/data/leaderboard.json",
+    "boards": [
+      "chessbench-all",
+      "live-discovery"
+    ],
+    "startedAt": "2026-11-30T02:05:00.002919+00:00",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>",
+    "retrievedAt": "2026-11-30T02:05:00.353873+00:00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://lmgame-lmgame-bench.hf.space/",
+    "boards": [
+      "lmgame-model"
+    ],
+    "startedAt": "2026-11-30T02:05:00.093320+00:00",
+    "status": 200,
+    "finalUrl": "https://lmgame-lmgame-bench.hf.space/",
+    "contentType": "text/html",
+    "lastModified": null,
+    "sha256": "3b63fcd91f26c61f3f7a26e29fafcd9d610faf5f850c3eb618f68d379c84e122",
+    "bytes": 227922,
+    "retrievedAt": "2026-11-30T02:05:02.051671+00:00",
+    "previousResponseSha256": "627da0102cbccdf925dbb555e7a2ce594eda99401aa84faff017a7556b606310",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 4
+  },
+  {
+    "url": "https://huggingface.co/spaces/lmgame/lmgame_bench/blob/main/leaderboard_utils.py",
+    "boards": [
+      "lmgame-model"
+    ],
+    "startedAt": "2026-11-30T02:05:00.183639+00:00",
+    "status": 200,
+    "finalUrl": "https://huggingface.co/spaces/lmgame/lmgame_bench/blob/main/leaderboard_utils.py",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "bd644f459bb8ab2d5a8df970753c4a8837eab49d0a110865208ca7711c632b8f",
+    "bytes": 164148,
+    "retrievedAt": "2026-11-30T02:05:00.993362+00:00",
+    "previousResponseSha256": "9d32e5632d3213812fdc350076bc938e8d0f0fd3207b531a800489e220296864",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://github.com/lmgame-org/GamingAgent",
+    "boards": [
+      "lmgame-model"
+    ],
+    "startedAt": "2026-11-30T02:05:00.297509+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/lmgame-org/GamingAgent",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "17179a4f75d2e2fb4d0456388ab711b075896d2724d7325c67d77fddeb057bdd",
+    "bytes": 300800,
+    "retrievedAt": "2026-11-30T02:05:01.434716+00:00",
+    "previousResponseSha256": "0ac4a545e5d6d01993a2a0e3c75bfb997787a80ca312a6a504d315c099a687db",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://antimlabs.com/vgbench",
+    "boards": [
+      "videogamebench-full"
+    ],
+    "startedAt": "2026-11-30T02:05:00.353997+00:00",
+    "status": 200,
+    "finalUrl": "https://antimlabs.com/vgbench",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "3e595b0bfad23d4aa4442f54dd61533ff897b880d6343ce54530e5c93bb28fd7",
+    "bytes": 43710,
+    "retrievedAt": "2026-11-30T02:05:01.862654+00:00",
+    "previousResponseSha256": "3c762b63bf61e1f9c7079783ec0b09574394d7a6efddb1b95cb4447a75e7a37e",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://visual-ai.github.io/gamebot/",
+    "boards": [
+      "gamebot"
+    ],
+    "startedAt": "2026-11-30T02:05:00.505444+00:00",
+    "status": 200,
+    "finalUrl": "https://visual-ai.github.io/gamebot/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Fri, 06 Nov 2026 06:28:29 GMT",
+    "sha256": "83d03900190eaff54964bbecf0307f3209287af2a87ffecc483f36e045871db0",
+    "bytes": 53978,
+    "retrievedAt": "2026-11-30T02:05:01.224053+00:00",
+    "previousResponseSha256": "83d03900190eaff54964bbecf0307f3209287af2a87ffecc483f36e045871db0",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 3
+  },
+  {
+    "url": "https://aclanthology.org/2025.acl-long.378/",
+    "boards": [
+      "gamebot"
+    ],
+    "startedAt": "2026-11-30T02:05:00.642403+00:00",
+    "status": 200,
+    "finalUrl": "https://aclanthology.org/2025.acl-long.378/",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Sun, 29 Nov 2026 14:28:18 GMT",
+    "sha256": "ec89be1af05185048428881590fbcd589a96e20e4075e45d906d2113372f3ba5",
+    "bytes": 46087,
+    "retrievedAt": "2026-11-30T02:05:01.892064+00:00",
+    "previousResponseSha256": "92b6214f10a13e6cba8ff7dc48bd0184afbd55f9d4a9ad72cc9b863122a96e60",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://github.com/Visual-AI/GAMEBoT",
+    "boards": [
+      "gamebot"
+    ],
+    "startedAt": "2026-11-30T02:05:01.017411+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/Visual-AI/GAMEBoT",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "d1960b6e8505bdba364284efee55b7fbfdffb6fc155fdc86d927759d8e5b281d",
+    "bytes": 295390,
+    "retrievedAt": "2026-11-30T02:05:02.500208+00:00",
+    "previousResponseSha256": "c3bc97066a4935bc7a4c4825d61ed12a38d55a98b9613de14f96a96a7706bc71",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 6
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition/leaderboards?challenge_leaderboard_extra_id=469&challenge_round_id=662",
+    "boards": [
+      "procgen-2020-generalization"
+    ],
+    "startedAt": "2026-11-30T02:05:01.163710+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition/leaderboards?challenge_leaderboard_extra_id=469&challenge_round_id=662",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "dc0a14194e0f7494390d1c26262137683732cd8b2843c17c38f4a294ba3bc9ff",
+    "bytes": 86638,
+    "retrievedAt": "2026-11-30T02:05:03.598719+00:00",
+    "previousResponseSha256": "fb9a3478a05c719f8048fa3a1c3288fa2e433c8f60a984552d57c9efc537edaa",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition",
+    "boards": [
+      "procgen-2020-generalization"
+    ],
+    "startedAt": "2026-11-30T02:05:01.232576+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "6cbd3635bf7e1a3b59ed6697b9a977f2e3068cf6b79cb23ea56fd3a78e9f06e5",
+    "bytes": 90869,
+    "retrievedAt": "2026-11-30T02:05:03.509352+00:00",
+    "previousResponseSha256": "4dd32960016dfe0cba5ea3d02511c0853e8150139b49f5f0c60503aed55d5998",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 2
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-the-nethack-challenge/leaderboards?challenge_leaderboard_extra_id=969&challenge_round_id=911",
+    "boards": [
+      "nethack-2021-overall"
+    ],
+    "startedAt": "2026-11-30T02:05:01.404587+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2021-the-nethack-challenge/leaderboards?challenge_leaderboard_extra_id=969&challenge_round_id=911",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "0b0da167900cf749c56e0a720cccd5939eb8162935949fe00cdd2c3ee12c3fd2",
+    "bytes": 138285,
+    "retrievedAt": "2026-11-30T02:05:03.633181+00:00",
+    "previousResponseSha256": "3068f02e517b64dd877ce65fec997e69706ce2e6ffdab30105285dc559a9ec54",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://nethackchallenge.com/report.html",
+    "boards": [
+      "nethack-2021-overall"
+    ],
+    "startedAt": "2026-11-30T02:05:01.449913+00:00",
+    "status": 200,
+    "finalUrl": "https://nethackchallenge.com/report.html",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Tue, 14 Dec 2021 15:09:02 GMT",
+    "sha256": "82fb5c5663683fd294accf2d255e2a8a5e3f4a79998bd2fd3ef798a127e4ef02",
+    "bytes": 21397,
+    "retrievedAt": "2026-11-30T02:05:02.858604+00:00",
+    "previousResponseSha256": "82fb5c5663683fd294accf2d255e2a8a5e3f4a79998bd2fd3ef798a127e4ef02",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 0
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-the-nethack-challenge",
+    "boards": [
+      "nethack-2021-overall"
+    ],
+    "startedAt": "2026-11-30T02:05:01.866754+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2021-the-nethack-challenge",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "c00e913a8e03ba88a052f784815c47c13f9a3cfa7496e6c490d8e8ebb1e6cdbe",
+    "bytes": 75290,
+    "retrievedAt": "2026-11-30T02:05:03.745767+00:00",
+    "previousResponseSha256": "8a5de041da8018c5e92466d87ae33416da6179d15495834d74ae336af8fc0986",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023/leaderboards?challenge_leaderboard_extra_id=1319&challenge_round_id=1295",
+    "boards": [
+      "meltingpot-2023-generalization"
+    ],
+    "startedAt": "2026-11-30T02:05:01.897646+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023/leaderboards?challenge_leaderboard_extra_id=1319&challenge_round_id=1295",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "7f05b800a4bfcc961027f5489dc2991b3f5027a55cabebd463af5a44addad66f",
+    "bytes": 180933,
+    "retrievedAt": "2026-11-30T02:05:04.819555+00:00",
+    "previousResponseSha256": "31c2d283231a497ef2c8af8695eaec8a1d31f3b91bb2178d06624f54bd632b16",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023",
+    "boards": [
+      "meltingpot-2023-generalization"
+    ],
+    "startedAt": "2026-11-30T02:05:02.076181+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/meltingpot-challenge-2023",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "94a4ae9ed364f078533f7b84cb73ca5bc2d86760d4a6d8d7bfc0a4bf1d044b1e",
+    "bytes": 88554,
+    "retrievedAt": "2026-11-30T02:05:04.185975+00:00",
+    "previousResponseSha256": "00cbd4191ad8d812986d3594339ce78ec4531bf385ed099603581a9f68b457df",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition/leaderboards?challenge_leaderboard_extra_id=788&challenge_round_id=956",
+    "boards": [
+      "minerl-2021-research"
+    ],
+    "startedAt": "2026-11-30T02:05:02.523921+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition/leaderboards?challenge_leaderboard_extra_id=788&challenge_round_id=956",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "f72c0736346c1ddfb2f48c8d187933e320be32276292b3413d65978881df2c7e",
+    "bytes": 96700,
+    "retrievedAt": "2026-11-30T02:05:04.838768+00:00",
+    "previousResponseSha256": "0073832e32362ff9362d2e5713c77d62aa30cdabbf6196d42bdb4a8c36bafa94",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition/leaderboards",
+    "boards": [
+      "minerl-2021-research"
+    ],
+    "startedAt": "2026-11-30T02:05:02.859884+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition/leaderboards",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "ee9f9a912cc91a115fd9c4898e36f1e80a879ca34bcb08404d26a971f8b1bb63",
+    "bytes": 96640,
+    "retrievedAt": "2026-11-30T02:05:04.720112+00:00",
+    "previousResponseSha256": "6b15cca2483808afd1501d707d57a260825cbb7bc39edbf12c20fe917f4a2202",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition",
+    "boards": [
+      "minerl-2021-research"
+    ],
+    "startedAt": "2026-11-30T02:05:03.522691+00:00",
+    "status": 200,
+    "finalUrl": "https://www.aicrowd.com/challenges/neurips-2021-minerl-diamond-competition",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "40ca5758cede4682b7c7bfdcb54f6fbe6b92d04f92b3ab6d82bf6837172e843c",
+    "bytes": 80402,
+    "retrievedAt": "2026-11-30T02:05:05.461114+00:00",
+    "previousResponseSha256": "46790d2b4fc13666fedcebbd0010c522f6016e0f1d01dd04df5be6ff5d75cb5a",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 0
+  },
+  {
+    "url": "https://github.com/TextArena/TextArena",
+    "boards": [
+      "textarena-balanced"
+    ],
+    "startedAt": "2026-11-30T02:05:03.610591+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/TextArena/TextArena",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "cf64560c033d21545eb9834fc6fc97c0e7b49a2304f83a494ce776a172fc75f8",
+    "bytes": 290111,
+    "retrievedAt": "2026-11-30T02:05:04.847261+00:00",
+    "previousResponseSha256": "427c036570e28d6cd98779c5ea5035c437dd6685889b814607d89ad2df9a7a2f",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 1
+  },
+  {
+    "url": "https://github.com/lechmazur/pgg_bench",
+    "boards": [
+      "pgg-trueskill"
+    ],
+    "startedAt": "2026-11-30T02:05:03.647834+00:00",
+    "status": 200,
+    "finalUrl": "https://github.com/lechmazur/pgg_bench",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "74980e5a4bbc72c0898dd4c6658ec4e555035e43544d02f9d8838cf12ad3b3ee",
+    "bytes": 380099,
+    "retrievedAt": "2026-11-30T02:05:05.185387+00:00",
+    "previousResponseSha256": "697eb3e030f1d4a5c77f63b46de59b465c2e9e72fa22ff3953b7d8d186666846",
+    "sameBytesAsPreviousCheck": false,
+    "tableCount": 2
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lechmazur/pgg_bench/main/README.md",
+    "boards": [
+      "pgg-trueskill"
+    ],
+    "startedAt": "2026-11-30T02:05:03.756083+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/lechmazur/pgg_bench/main/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "865184383e0ea5bd2cc1c4b640427043a728f855421a3f1047b7bfa5c2b48f7f",
+    "bytes": 42316,
+    "retrievedAt": "2026-11-30T02:05:04.689644+00:00",
+    "previousResponseSha256": "865184383e0ea5bd2cc1c4b640427043a728f855421a3f1047b7bfa5c2b48f7f",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://pokeagent.github.io/leaderboard.html",
+    "boards": [
+      "pokeagent-2025-gen1ou",
+      "pokeagent-2025-gen9ou",
+      "pokeagent-2025-speedrun"
+    ],
+    "startedAt": "2026-11-30T02:05:04.198245+00:00",
+    "status": 200,
+    "finalUrl": "https://pokeagent.github.io/leaderboard.html",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Mon, 08 Dec 2025 03:15:54 GMT",
+    "sha256": "3a2a22ccdfa340eace45ae698cc3c4474c730cf4ebc16f05976c014d36326647",
+    "bytes": 76359,
+    "retrievedAt": "2026-11-30T02:05:04.939976+00:00",
+    "previousResponseSha256": "3a2a22ccdfa340eace45ae698cc3c4474c730cf4ebc16f05976c014d36326647",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 3
+  },
+  {
+    "url": "https://pokeagent.github.io/leaderboard/track1_qualifying.json",
+    "boards": [
+      "pokeagent-2025-gen1ou",
+      "pokeagent-2025-gen9ou"
+    ],
+    "startedAt": "2026-11-30T02:05:04.690270+00:00",
+    "status": 200,
+    "finalUrl": "https://pokeagent.github.io/leaderboard/track1_qualifying.json",
+    "contentType": "application/json; charset=utf-8",
+    "lastModified": "Mon, 08 Dec 2025 03:15:55 GMT",
+    "sha256": "06dbadf75322ea32ac58c9202df2297667bb46420498669410985022d5d3677d",
+    "bytes": 63828,
+    "retrievedAt": "2026-11-30T02:05:05.387857+00:00",
+    "previousResponseSha256": "06dbadf75322ea32ac58c9202df2297667bb46420498669410985022d5d3677d",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://pokeagent.github.io/track1.html",
+    "boards": [
+      "pokeagent-2025-gen1ou",
+      "pokeagent-2025-gen9ou"
+    ],
+    "startedAt": "2026-11-30T02:05:04.732836+00:00",
+    "status": 200,
+    "finalUrl": "https://pokeagent.github.io/track1.html",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Mon, 08 Dec 2025 03:15:54 GMT",
+    "sha256": "a264b6c77bb924d5552f2abfd9d23c53897b3fddd241560f37f6ab758149822d",
+    "bytes": 39328,
+    "retrievedAt": "2026-11-30T02:05:05.278582+00:00",
+    "previousResponseSha256": "a264b6c77bb924d5552f2abfd9d23c53897b3fddd241560f37f6ab758149822d",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 1
+  },
+  {
+    "url": "https://pokeagent.github.io/leaderboard/speedrunning.json",
+    "boards": [
+      "pokeagent-2025-speedrun"
+    ],
+    "startedAt": "2026-11-30T02:05:04.834276+00:00",
+    "status": 200,
+    "finalUrl": "https://pokeagent.github.io/leaderboard/speedrunning.json",
+    "contentType": "application/json; charset=utf-8",
+    "lastModified": "Mon, 08 Dec 2025 03:15:54 GMT",
+    "sha256": "52d9620c26725249683727bba00f3faaa250fe224dc9d5d89566d56ef0e8ff65",
+    "bytes": 38118,
+    "retrievedAt": "2026-11-30T02:05:05.507740+00:00",
+    "previousResponseSha256": "52d9620c26725249683727bba00f3faaa250fe224dc9d5d89566d56ef0e8ff65",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://pokeagent.github.io/track2.html",
+    "boards": [
+      "pokeagent-2025-speedrun"
+    ],
+    "startedAt": "2026-11-30T02:05:04.860157+00:00",
+    "status": 200,
+    "finalUrl": "https://pokeagent.github.io/track2.html",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Mon, 08 Dec 2025 03:15:54 GMT",
+    "sha256": "3febbc53bcee86be3b9e540346e7b593e32a078031e60b4477c49dcc60dd84fd",
+    "bytes": 24723,
+    "retrievedAt": "2026-11-30T02:05:05.335011+00:00",
+    "previousResponseSha256": "3febbc53bcee86be3b9e540346e7b593e32a078031e60b4477c49dcc60dd84fd",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 0
+  },
+  {
+    "url": "https://benchmarks.duellab.org/leaderboard.csv",
+    "boards": [
+      "live-discovery"
+    ],
+    "startedAt": "2026-11-30T02:05:04.860575+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/leaderboard.csv",
+    "contentType": "text/csv; charset=utf-8",
+    "lastModified": null,
+    "sha256": "ff4785bebc236a3a18a1e005599f505a1cf667fec144c7cda5e23a4d598a2bc0",
+    "bytes": 9031101,
+    "retrievedAt": "2026-11-30T02:05:07.631497+00:00",
+    "previousResponseSha256": "763f164934f6590fabd1e06f75059b186365713c81985deaca2469ce535a78e9",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://arxiv.org/abs/2605.09965",
+    "boards": [
+      "live-discovery"
+    ],
+    "startedAt": "2026-11-30T02:05:04.945755+00:00",
+    "status": 200,
+    "finalUrl": "https://arxiv.org/abs/2605.09965",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Tue, 27 Oct 2026 01:50:06 GMT",
+    "sha256": "1240858c6e4b58d14798c81ce2fb543a868629d19825f5d1cb6946a3e630b1a0",
+    "bytes": 44507,
+    "retrievedAt": "2026-11-30T02:05:05.251808+00:00",
+    "previousResponseSha256": "1240858c6e4b58d14798c81ce2fb543a868629d19825f5d1cb6946a3e630b1a0",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 1
+  },
+  {
+    "url": "https://benchmarks.duellab.org/leaderboard.json",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.208977+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/leaderboard.json",
+    "contentType": "application/json",
+    "lastModified": null,
+    "sha256": "2eb3d49acdc43c2d6e99bac75fff802e337845da68d890cfacd3e79e3624ff73",
+    "bytes": 11849,
+    "retrievedAt": "2026-11-30T02:05:06.079596+00:00",
+    "previousResponseSha256": "e31c5d02a924ac0efaf90b1b5aa4cd98c0f5c7edfd6bc257c7b0924d4080c2cd",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/master/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.257539+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/master/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "c587cc5dc6ccca783e5ab02528c586764b8aa37da39f333f017df6ebe42d8575",
+    "bytes": 5465,
+    "retrievedAt": "2026-11-30T02:05:05.853380+00:00",
+    "previousResponseSha256": "c587cc5dc6ccca783e5ab02528c586764b8aa37da39f333f017df6ebe42d8575",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/danijar/crafter/main/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.283123+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/danijar/crafter/main/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "cc09873f584c2bcfcface362f0eb386121b1bb14d02d13b0ec67ba8bb0bf8c47",
+    "bytes": 7317,
+    "retrievedAt": "2026-11-30T02:05:05.838484+00:00",
+    "previousResponseSha256": "cc09873f584c2bcfcface362f0eb386121b1bb14d02d13b0ec67ba8bb0bf8c47",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/allenai/ScienceWorld/main/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.339467+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/allenai/ScienceWorld/main/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "2cdb71716ca2b4b6a34bdadf67f4673b511e489bb2c4143fe0b6be6a5aef7d73",
+    "bytes": 8936,
+    "retrievedAt": "2026-11-30T02:05:06.198548+00:00",
+    "previousResponseSha256": "2cdb71716ca2b4b6a34bdadf67f4673b511e489bb2c4143fe0b6be6a5aef7d73",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TextArena/TextArena/main/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.388465+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/TextArena/TextArena/main/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "986b0cf8dfdabd11a699f1bcb2bbf2ecac10b5394309332a946239c4a87982b0",
+    "bytes": 9467,
+    "retrievedAt": "2026-11-30T02:05:06.742502+00:00",
+    "previousResponseSha256": "986b0cf8dfdabd11a699f1bcb2bbf2ecac10b5394309332a946239c4a87982b0",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/google-deepmind/open_spiel/master/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.471495+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/google-deepmind/open_spiel/master/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "9227a2eaf8ac52b3725ffb84b162eb2305c0caecfc89e3460ae50c17cbc286d3",
+    "bytes": 5022,
+    "retrievedAt": "2026-11-30T02:05:05.897267+00:00",
+    "previousResponseSha256": "9227a2eaf8ac52b3725ffb84b162eb2305c0caecfc89e3460ae50c17cbc286d3",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/master/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.508558+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/Farama-Foundation/PettingZoo/master/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "23570128a4eecf9c4229b9c71c6902bd50729266e7e7b3d83b7cbd07a1c33169",
+    "bytes": 5763,
+    "retrievedAt": "2026-11-30T02:05:05.953811+00:00",
+    "previousResponseSha256": "23570128a4eecf9c4229b9c71c6902bd50729266e7e7b3d83b7cbd07a1c33169",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://huggingface.co/spaces/lmgame/lmgame_bench/raw/main/leaderboard_utils.py",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.839493+00:00",
+    "status": 200,
+    "finalUrl": "https://huggingface.co/spaces/lmgame/lmgame_bench/raw/main/leaderboard_utils.py",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "f389eb545da2f552ab0c4c3c1379fe6529f64a77459387853112b6d2851b99b5",
+    "bytes": 19345,
+    "retrievedAt": "2026-11-30T02:05:06.528243+00:00",
+    "previousResponseSha256": "f389eb545da2f552ab0c4c3c1379fe6529f64a77459387853112b6d2851b99b5",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://huggingface.co/spaces/lmgame/lmgame_bench/raw/main/data_visualization.py",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.854195+00:00",
+    "status": 200,
+    "finalUrl": "https://huggingface.co/spaces/lmgame/lmgame_bench/raw/main/data_visualization.py",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "11f5d56996d19ecda68d0e45787a80e826a5b94ae855a5e5f09c20d74ccc5c72",
+    "bytes": 32931,
+    "retrievedAt": "2026-11-30T02:05:06.497657+00:00",
+    "previousResponseSha256": "11f5d56996d19ecda68d0e45787a80e826a5b94ae855a5e5f09c20d74ccc5c72",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://chessbench.org/methodology",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.898033+00:00",
+    "status": "failed",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)>",
+    "retrievedAt": "2026-11-30T02:05:06.042378+00:00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/v3.2.0/README.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:05.954648+00:00",
+    "status": 200,
+    "finalUrl": "https://raw.githubusercontent.com/Farama-Foundation/Minigrid/v3.2.0/README.md",
+    "contentType": "text/plain; charset=utf-8",
+    "lastModified": null,
+    "sha256": "29c9ac0e91b859739bb267c1f8906803bab45311b1b4cbecfeb7d37196886876",
+    "bytes": 5583,
+    "retrievedAt": "2026-11-30T02:05:06.679897+00:00",
+    "previousResponseSha256": "29c9ac0e91b859739bb267c1f8906803bab45311b1b4cbecfeb7d37196886876",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://openspiel.readthedocs.io/en/latest/api_reference.html",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:06.042534+00:00",
+    "status": 200,
+    "finalUrl": "https://openspiel.readthedocs.io/en/latest/api_reference.html",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": "Thu, 29 Oct 2026 18:50:23 GMT",
+    "sha256": "99c0e96a5c3fedfacaf38b6dbafd298f3ddfcb8834c92598adfd03dc2e53cdfb",
+    "bytes": 45509,
+    "retrievedAt": "2026-11-30T02:05:07.208686+00:00",
+    "previousResponseSha256": "99c0e96a5c3fedfacaf38b6dbafd298f3ddfcb8834c92598adfd03dc2e53cdfb",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 3
+  },
+  {
+    "url": "https://github.com/google-deepmind/open_spiel/blob/master/docs/api_reference.md",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:06.080564+00:00",
+    "status": "failed",
+    "error": "HTTP Error 503: Service Unavailable",
+    "retrievedAt": "2026-11-30T02:05:06.727552+00:00",
+    "sameBytesAsPreviousCheck": false
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/release-manifest.json",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:06.199354+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/release-manifest.json",
+    "contentType": "application/json",
+    "lastModified": null,
+    "sha256": "1d0185aaf0af4997d87f5644eb7e128cf6fb9a1ffcdff735b8053e3542e95420",
+    "bytes": 301062,
+    "retrievedAt": "2026-11-30T02:05:07.599283+00:00",
+    "previousResponseSha256": "1d0185aaf0af4997d87f5644eb7e128cf6fb9a1ffcdff735b8053e3542e95420",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/leaderboard.csv",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:06.498398+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/leaderboard.csv",
+    "contentType": "text/csv; charset=utf-8",
+    "lastModified": null,
+    "sha256": "763f164934f6590fabd1e06f75059b186365713c81985deaca2469ce535a78e9",
+    "bytes": 9013240,
+    "retrievedAt": "2026-11-30T02:05:10.457298+00:00",
+    "previousResponseSha256": "763f164934f6590fabd1e06f75059b186365713c81985deaca2469ce535a78e9",
+    "sameBytesAsPreviousCheck": true
+  },
+  {
+    "url": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/data-dictionary",
+    "boards": [],
+    "startedAt": "2026-11-30T02:05:06.528956+00:00",
+    "status": 200,
+    "finalUrl": "https://benchmarks.duellab.org/releases/gb2-20261121-2b6a3a9e2dd6/data-dictionary",
+    "contentType": "text/html; charset=utf-8",
+    "lastModified": null,
+    "sha256": "8f3310047aedf8ce1ad48d9f565519532cd7c000586a463446b4c0ce25924438",
+    "bytes": 76238,
+    "retrievedAt": "2026-11-30T02:05:08.640725+00:00",
+    "previousResponseSha256": "8f3310047aedf8ce1ad48d9f565519532cd7c000586a463446b4c0ce25924438",
+    "sameBytesAsPreviousCheck": true,
+    "tableCount": 0
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "status": "accepted",
+  "sources": [
+    {
+      "source": "DuelLab GameBench 2",
+      "release": "gb2-20261124-ddeb638de3d9",
+      "resultsUpdatedAt": "2026-11-24T08:13:16Z",
+      "models": 127,
+      "reasoningConfigurations": 341,
+      "ratedMatches": 905601,
+      "previousRatedMatches": 896235,
+      "csvRows": 5675,
+      "protocolIdentifiersUnchanged": {
+        "schema_version": 6,
+        "benchmark_line": "gamebench2",
+        "benchmark_version": "2-known8-r3",
+        "scoring_policy_id": "recorded_request_aliases_official_qualification_v19",
+        "reasoning_policy_id": "gb2_reasoning_brackets_v2",
+        "rating_method_id": "bradley_terry_newton",
+        "game_policy": "public_named",
+        "game_count": 8,
+        "comparison_boundary": "GameBench 1 and GameBench 2 use different game sets and evaluation contexts; their scores and ranks are not directly comparable.",
+        "data_license": "CC BY 4.0"
+      },
+      "validation": "Fixed release CSV hash matches release manifest and latest public CSV; all imported numeric metrics finite; only this source replaced."
+    },
+    {
+      "source": "SC2 AI Arena",
+      "season": "2026 Season 2",
+      "bots": 210,
+      "previousBots": 188,
+      "divisions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "mirrorSyncedAt": "2026-11-30T02:04:00Z",
+      "resultUpdatedAt": null,
+      "validation": "Official rules unchanged. All public-mirror Bot IDs unique; source ranks and every division retained. Mirror sync time is not a result date."
+    }
+  ],
+  "unrelatedBoardsPreserved": true
+}
